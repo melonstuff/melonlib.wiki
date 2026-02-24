@@ -1,8 +1,9 @@
 # What are modules?
-Modules are how you, a user, interacts with MelonLib and its components in a reliable easy way. Modules provide 3 key features.
+Modules are how you, a user, interacts with MelonLib and its components in a reliable easy way. Modules provide 4 key features.
 1. Resolving load-order issues through a well defined load order
 2. Incentivizing an (opinionated) well structured project structure
 3. Meta analysis of code at runtime, although niche it can be quite useful
+4. Separation of client, shared and server files through prefixes.
 
 # Creating a module
 If you'd like to get started quickly, clone [the module template repository](https://github.com/melonstuff/melonlib_template)
