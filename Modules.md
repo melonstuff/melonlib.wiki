@@ -6,8 +6,9 @@ Modules are how you, a user, interacts with MelonLib and its components in a rel
 4. Separation of client, shared and server files through prefixes.
 
 # Creating a module
-If you'd like to get started quickly, clone [the module template repository](https://github.com/melonstuff/melonlib_template)
-Otherwise
+If you'd like to get started quickly, clone [the module template repository](https://github.com/melonstuff/melonlib_template)  
+
+Otherwise, if you'd prefer not to use the template:
 1. Create an addon in `garrysmod/addons/`
 2. Inside your addon folder create `lua/melon/modules/`
 3. Inside that folder, create a folder for your module
