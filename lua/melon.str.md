@@ -1,2 +1,2 @@
-## melon.str.Iter
+## melon.str.Iter:Some()
 some
