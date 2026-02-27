@@ -1,7 +1,7 @@
 **melon.math**
 <hr>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_math.lua#L10)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_math.lua#L11)   
 
 Misc math functions  
 [melon](https://github.com/melonstuff/melonlib/wiki/melon)  
@@ -9,7 +9,7 @@ Misc math functions
 <details open>  
 <summary><h2>melon.math.distance</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_math.lua#L58)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_math.lua#L59)   
 <code>melon.math.distance(x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -27,7 +27,7 @@ Gets the distance between x and y
 <details open>  
 <summary><h2>melon.math.max</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_math.lua#L21)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_math.lua#L22)   
 <code>melon.math.max(tbl: [table](https://wiki.facepunch.com/gmod/table), key?: [any](https://wiki.facepunch.com/gmod/any)) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -49,7 +49,7 @@ math.max on all table elements
 <details open>  
 <summary><h2>melon.math.min</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_math.lua#L40)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_math.lua#L41)   
 <code>melon.math.min(tbl: [table](https://wiki.facepunch.com/gmod/table), key?: [any](https://wiki.facepunch.com/gmod/any)) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -71,7 +71,7 @@ math.min on all table elements
 <details open>  
 <summary><h2>melon.math.sum</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_math.lua#L70)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_math.lua#L71)   
 <code>melon.math.sum(table: [table](https://wiki.facepunch.com/gmod/table)) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
   

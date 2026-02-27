@@ -5,6 +5,23 @@
 > This module is undocumented, realm information might not be accurate.  
   
 [melon.thirdparty](https://github.com/melonstuff/melonlib/wiki/melon.thirdparty) - [melon.noise](https://github.com/melonstuff/melonlib/wiki/melon.noise) - [melon.PanelDevSuite](https://github.com/melonstuff/melonlib/wiki/melon.PanelDevSuite) - [melon.masks](https://github.com/melonstuff/melonlib/wiki/melon.masks) - [melon.http](https://github.com/melonstuff/melonlib/wiki/melon.http) - [melon.net](https://github.com/melonstuff/melonlib/wiki/melon.net) - [melon.tool](https://github.com/melonstuff/melonlib/wiki/melon.tool) - [melon.panels](https://github.com/melonstuff/melonlib/wiki/melon.panels) - [melon.iter](https://github.com/melonstuff/melonlib/wiki/melon.iter) - [melon.colors](https://github.com/melonstuff/melonlib/wiki/melon.colors) - [melon.text](https://github.com/melonstuff/melonlib/wiki/melon.text) - [melon.math](https://github.com/melonstuff/melonlib/wiki/melon.math) - [melon.table](https://github.com/melonstuff/melonlib/wiki/melon.table) - [melon.lua](https://github.com/melonstuff/melonlib/wiki/melon.lua) - [melon.char](https://github.com/melonstuff/melonlib/wiki/melon.char) - [melon.stencil](https://github.com/melonstuff/melonlib/wiki/melon.stencil) - [melon.str](https://github.com/melonstuff/melonlib/wiki/melon.str) - [melon.sql](https://github.com/melonstuff/melonlib/wiki/melon.sql) - [melon.elements](https://github.com/melonstuff/melonlib/wiki/melon.elements) - [melon.string](https://github.com/melonstuff/melonlib/wiki/melon.string)  
+# Members  
+<details>  
+<summary><h2>melon.InvalidImage</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L12)   
+
+Material for loading images  
+</details>  
+  
+<details>  
+<summary><h2>melon.LogTypes</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_logging.lua#L9)   
+
+List of all log types  
+</details>  
+  
 # Functions  
 <details open>  
 <summary><h2>melon.AF</h2></summary>
@@ -317,26 +334,6 @@ Adds a debug keybind, this is overriden on file save so you can only have one
 </details>  
   
 <details open>  
-<summary><h2>melon.DebugLine</h2></summary>
-   
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_vgui.lua#L58)   
-<code>melon.DebugLine(x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), p?: [Panel](https://wiki.facepunch.com/gmod/Panel), id?: [string](https://wiki.facepunch.com/gmod/string))</code>  
-<details><summary>Argument and Return information</summary>
-  
-#### Arguments  
-| # | Name | Type | Description |   
-| --- | --- | --- | --- |   
-| 1 | x | [number](https://wiki.facepunch.com/gmod/number) | X Coord to put the line at |   
-| 2 | y | [number](https://wiki.facepunch.com/gmod/number) | Y Coord to put the line at |   
-| 3 | p? | [Panel](https://wiki.facepunch.com/gmod/Panel) | Panel this line is relative to |   
-| 4 | id? | [string](https://wiki.facepunch.com/gmod/string) | String to render next to this line |   
-
-</details>  
-
-Creates a line rendered on screen until the next melon.Debug call  
-</details>  
-  
-<details open>  
 <summary><h2>melon.DebugNamed</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L418)   
@@ -545,7 +542,7 @@ Weird experiment thats not really used, dont use.
 <details open>  
 <summary><h2>melon.DrawAvatar</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L168)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L166)   
 <code>melon.DrawAvatar(stid: [string](https://wiki.facepunch.com/gmod/string), x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -592,7 +589,7 @@ Draws blur!
 <details open>  
 <summary><h2>melon.DrawImage</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L87)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L85)   
 <code>melon.DrawImage(url: [string](https://wiki.facepunch.com/gmod/string), x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -617,7 +614,7 @@ Draw an image, handles loading and everything else for you, for use in a 2d rend
 <details open>  
 <summary><h2>melon.DrawImageRotated</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L116)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L114)   
 <code>melon.DrawImageRotated(url: [string](https://wiki.facepunch.com/gmod/string), x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number), rot: [number](https://wiki.facepunch.com/gmod/number)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -788,7 +785,7 @@ Identical to [melon.GenerateSuperellipse](https://github.com/melonstuff/melonlib
 <details open>  
 <summary><h2>melon.GetPlayerAvatar</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L143) ![internal](./images/internal.png)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L141) ![internal](./images/internal.png)   
 <code>melon.GetPlayerAvatar(stid64: [string](https://wiki.facepunch.com/gmod/string)) -> [IMaterial](https://wiki.facepunch.com/gmod/IMaterial)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -888,7 +885,7 @@ the elements of the `iter`. The returned value is a table whose keys are those r
 <details open>  
 <summary><h2>melon.HTTP</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_delay_http.lua#L19)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_delay_http.lua#L20)   
 <code>melon.HTTP(data: [HTTPRequest](https://wiki.facepunch.com/gmod/HTTPRequest))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -905,7 +902,7 @@ Queues an HTTP request to run whenever available
 <details open>  
 <summary><h2>melon.Image</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L25)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L23)   
 <code>melon.Image(url: [string](https://wiki.facepunch.com/gmod/string), callback: func)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -988,7 +985,7 @@ Maps a table to a new table, calling `fn` with every key/value pair.
 <details open>  
 <summary><h2>melon.Join</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L115)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L114)   
 <code>melon.Join(iter: func, t: [table](https://wiki.facepunch.com/gmod/table), sep: [string](https://wiki.facepunch.com/gmod/string)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -1011,7 +1008,7 @@ Loops through `t` using `iter` and concats each element into a string separated 
 <details open>  
 <summary><h2>melon.KV2VK</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L132)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L131)   
 <code>melon.KV2VK(tbl: [table](https://wiki.facepunch.com/gmod/table)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -1167,7 +1164,7 @@ Creates a new [melon.STREAM](https://github.com/melonstuff/melonlib/wiki/melon.S
 <details open>  
 <summary><h2>melon.Pack</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L167)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L166)   
 <code>melon.Pack(args: varargs) -> [number](https://wiki.facepunch.com/gmod/number), [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -1571,7 +1568,7 @@ Tracks a loop with the given id to prevent stack overflows, nothing fancy.
 <details open>  
 <summary><h2>melon.SubTable</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L148)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L147)   
 <code>melon.SubTable(tbl: [table](https://wiki.facepunch.com/gmod/table), from: [number](https://wiki.facepunch.com/gmod/number), to: [number](https://wiki.facepunch.com/gmod/number)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -1690,7 +1687,7 @@ Same as [melon.Font](https://github.com/melonstuff/melonlib/wiki/melon#melonfont
 <details open>  
 <summary><h2>melon.XPack</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L183)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L182)   
 <code>melon.XPack(success: [bool](https://wiki.facepunch.com/gmod/boolean), args: varargs) -> [number](https://wiki.facepunch.com/gmod/number), [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -2204,24 +2201,6 @@ Gets a value at the given coords
 </details>  
   
 <details open>  
-<summary><h2>melon.LOGINFO</h2></summary>
-   
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_logging.lua#L199)   
-
-Information passed to and from the logger  
-#### Accessors  
-All of these values have `Set*`/`Get*` methods for them. They can also be indexed by their name, `object.*`  
-| Name | Type | Comment |   
-| --- | --- | --- |   
-| message | [string](https://wiki.facepunch.com/gmod/string) | Message passed to the logger, post format |   
-| trace | [string](https://wiki.facepunch.com/gmod/string) | Traceback from the caller |   
-| time | [number](https://wiki.facepunch.com/gmod/number) | Time from `os.time` from when the log was created |   
-| level | [melon.LOG_](melon.LOG_) | Logging level |   
-| handler | [fn](https://wiki.facepunch.com/gmod/function) | The handler function |   
-| fmt_time | [string](https://wiki.facepunch.com/gmod/string) | The formatted time of when the logging took place |   
-</details>  
-  
-<details open>  
 <summary><h2>melon.PromiseErrorObj</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_promise.lua#L13) ![internal](./images/internal.png)   
@@ -2383,6 +2362,25 @@ Gets the written string and resets the stream,
 
 Appends a [melon.string.Format](https://github.com/melonstuff/melonlib/wiki/melon.string#melonstringformat) formatted string to the end of the buffer  
 </details>  
+</details>  
+  
+# DataClasses  
+> [!NOTE]  
+> DataClasses act as regular classes, except that they are virtual constructs used only one place, usually passing to or from functions.  
+<details open>  
+<summary><h2>melon.LOGINFO</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_logging.lua#L198)   
+
+Information passed to and from the logger  
+| Name | Type | Comment |   
+| --- | --- | --- |   
+| message | [string](https://wiki.facepunch.com/gmod/string) | Message passed to the logger, post format |   
+| trace | [string](https://wiki.facepunch.com/gmod/string) | Traceback from the caller |   
+| time | [number](https://wiki.facepunch.com/gmod/number) | Time from `os.time` from when the log was created |   
+| level | [melon.LOG_](melon.LOG_) | Logging level |   
+| handler | [fn](https://wiki.facepunch.com/gmod/function) | The handler function |   
+| fmt_time | [string](https://wiki.facepunch.com/gmod/string) | The formatted time of when the logging took place |   
 </details>  
   
 # Enumerations  

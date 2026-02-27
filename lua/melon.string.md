@@ -14,6 +14,15 @@ melon.string.Format("{1.key | uppercase}", {key = "by a key"})
 melon.string.Format("{uppercase($1)}", "make this uppercase")
 melon.string.Format("the following is escaped: {!uppercase($1)}")  
 ```  
+# Members  
+<details>  
+<summary><h2>melon.string.filters</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L27)   
+
+List of all string filters  
+</details>  
+  
 # Functions  
 <details open>  
 <summary><h2>melon.string.CallFil</h2></summary>
