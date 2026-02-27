@@ -18,15 +18,15 @@ Table of all network listeners
 <details open>  
 <summary><h2>melon.net.AwaitNotify</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L68)   
-<code>melon.net.AwaitNotify(id: [string](https://wiki.facepunch.com/gmod/string), on: function)</code>  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L80)   
+<code>melon.net.AwaitNotify(id: [string](https://wiki.facepunch.com/gmod/string), on: [function](https://wiki.facepunch.com/gmod/function))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | id | [string](https://wiki.facepunch.com/gmod/string) | The identifier of the notification |   
-| 2 | on | function | The callback, called with the status and data passed from the server |   
+| 2 | on | [function](https://wiki.facepunch.com/gmod/function) | The callback, called with the status and data passed from the server |   
 
 </details>  
 
@@ -47,7 +47,7 @@ net.SendToServer()
 <details open>  
 <summary><h2>melon.net.ClearAwait</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L79)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L91)   
 <code>melon.net.ClearAwait(id: [string](https://wiki.facepunch.com/gmod/string))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -64,8 +64,8 @@ Removes an await notification callback
 <details open>  
 <summary><h2>melon.net.Notify</h2></summary>
    
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L41)   
-<code>melon.net.Notify(ply: [Player](https://wiki.facepunch.com/gmod/PLAYER), id: [string](https://wiki.facepunch.com/gmod/string), type: melon.net.NOTIFY_, data: [any](https://wiki.facepunch.com/gmod/any))</code>  
+[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L53)   
+<code>melon.net.Notify(ply: [Player](https://wiki.facepunch.com/gmod/PLAYER), id: [string](https://wiki.facepunch.com/gmod/string), type: [melon.net.NOTIFY_](melon.net.NOTIFY_), data: [any](https://wiki.facepunch.com/gmod/any))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -73,7 +73,7 @@ Removes an await notification callback
 | --- | --- | --- | --- |   
 | 1 | ply | [Player](https://wiki.facepunch.com/gmod/PLAYER) | The player to notify |   
 | 2 | id | [string](https://wiki.facepunch.com/gmod/string) | The string ID of the notification for callbacks on the client |   
-| 3 | type | melon.net.NOTIFY_ | The notification type |   
+| 3 | type | [melon.net.NOTIFY_](melon.net.NOTIFY_) | The notification type |   
 | 4 | data | [any](https://wiki.facepunch.com/gmod/any) | Data to send to the client callback, uses net.WriteType so be careful |   
 
 </details>  
@@ -257,17 +257,17 @@ Internal initialization for a Schema Object
 <summary><h2>melon.net.SchemaObj:RecvOn</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L243)   
-<code>melon.net.SchemaObj:RecvOn(on: melon.net.RECV_ON_) -> self</code>  
+<code>melon.net.SchemaObj:RecvOn(on: [melon.net.RECV_ON_](melon.net.RECV_ON_)) -> [self](melon.net.SchemaObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | on | melon.net.RECV_ON_ | Where to allow recieving from |   
+| 1 | on | [melon.net.RECV_ON_](melon.net.RECV_ON_) | Where to allow recieving from |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The SchemaObj |   
+| 1 | self | [self](melon.net.SchemaObj) | The SchemaObj |   
 
 </details>  
 This is set to recv on CLIENT by default, you need to switch this in order to be
@@ -281,19 +281,19 @@ and the server has to sit there and take it, just to reject it later
 <summary><h2>melon.net.SchemaObj:Array</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L332)   
-<code>melon.net.SchemaObj:Array(name: [string](https://wiki.facepunch.com/gmod/string), type: melon.net.TYPE_, optional?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> self</code>  
+<code>melon.net.SchemaObj:Array(name: [string](https://wiki.facepunch.com/gmod/string), type: [melon.net.TYPE_](melon.net.TYPE_), optional?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> [self](melon.net.SchemaObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | name | [string](https://wiki.facepunch.com/gmod/string) | Keyname of the array |   
-| 2 | type | melon.net.TYPE_ | Type enum of the data being sent |   
+| 2 | type | [melon.net.TYPE_](melon.net.TYPE_) | Type enum of the data being sent |   
 | 3 | optional? | [bool](https://wiki.facepunch.com/gmod/boolean) | Is this array optional |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The SchemaObj |   
+| 1 | self | [self](melon.net.SchemaObj) | The SchemaObj |   
 
 </details>  
 Adds an array to the schema, which sends a sequental table of allowed types
@@ -305,7 +305,7 @@ Tables are always scrubbed for server safety
 <summary><h2>melon.net.SchemaObj:Recv</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L227)   
-<code>melon.net.SchemaObj:Recv(data: [table](https://wiki.facepunch.com/gmod/table), sender: [Player](https://wiki.facepunch.com/gmod/PLAYER), obj: SchemaObj)</code>  
+<code>melon.net.SchemaObj:Recv(data: [table](https://wiki.facepunch.com/gmod/table), sender: [Player](https://wiki.facepunch.com/gmod/PLAYER), obj: [melon.net.SchemaObj](melon.net.SchemaObj))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -313,7 +313,7 @@ Tables are always scrubbed for server safety
 | --- | --- | --- | --- |   
 | 1 | data | [table](https://wiki.facepunch.com/gmod/table) | The data recieved |   
 | 2 | sender | [Player](https://wiki.facepunch.com/gmod/PLAYER) | If on the server then this is the player that sent the message |   
-| 3 | obj | SchemaObj | The SchemaObj |   
+| 3 | obj | [melon.net.SchemaObj](melon.net.SchemaObj) | The SchemaObj |   
 
 </details>  
 Function to call when recieving data
@@ -325,14 +325,14 @@ You should treat this like a method even though it isnt really one, as seen in t
 <summary><h2>melon.net.SchemaObj:Send</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L453)   
-<code>melon.net.SchemaObj:Send(tbl: [table](https://wiki.facepunch.com/gmod/table), to: Player|table) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
+<code>melon.net.SchemaObj:Send(tbl: [table](https://wiki.facepunch.com/gmod/table), to: [table](https://wiki.facepunch.com/gmod/table)<[Player](https://wiki.facepunch.com/gmod/PLAYER)>) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | tbl | [table](https://wiki.facepunch.com/gmod/table) | Table to write |   
-| 2 | to | Player|table | A table of players or a player, accepts what net.Send does, doesn't matter on the client since it uses net.SendToServer. |   
+| 2 | to | [table](https://wiki.facepunch.com/gmod/table)<[Player](https://wiki.facepunch.com/gmod/PLAYER)> | A table of players or a player, accepts what net.Send does, doesn't matter on the client since it uses net.SendToServer. |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -399,19 +399,19 @@ Is the argument table provided valid to this schema
 <summary><h2>melon.net.SchemaObj:Value</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L293)   
-<code>melon.net.SchemaObj:Value(name: [string](https://wiki.facepunch.com/gmod/string), type: melon.net.TYPE_, optional?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> self</code>  
+<code>melon.net.SchemaObj:Value(name: [string](https://wiki.facepunch.com/gmod/string), type: [melon.net.TYPE_](melon.net.TYPE_), optional?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> [self](melon.net.SchemaObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | name | [string](https://wiki.facepunch.com/gmod/string) | Keyname of the value |   
-| 2 | type | melon.net.TYPE_ | Type of the value |   
+| 2 | type | [melon.net.TYPE_](melon.net.TYPE_) | Type of the value |   
 | 3 | optional? | [bool](https://wiki.facepunch.com/gmod/boolean) | Is this value optional |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The SchemaObj |   
+| 1 | self | [self](melon.net.SchemaObj) | The SchemaObj |   
 
 </details>  
 
@@ -450,7 +450,7 @@ Adds a value row to the schema
 <summary><h2>melon.net.SchemaObj:Schema</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L310)   
-<code>melon.net.SchemaObj:Schema(name: [string](https://wiki.facepunch.com/gmod/string), identifier: [string](https://wiki.facepunch.com/gmod/string), optional?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> self</code>  
+<code>melon.net.SchemaObj:Schema(name: [string](https://wiki.facepunch.com/gmod/string), identifier: [string](https://wiki.facepunch.com/gmod/string), optional?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> [self](melon.net.SchemaObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -462,7 +462,7 @@ Adds a value row to the schema
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The SchemaObj |   
+| 1 | self | [self](melon.net.SchemaObj) | The SchemaObj |   
 
 </details>  
 
@@ -472,34 +472,49 @@ Adds a schema row to the schema, used to send nested schemas
   
 # Enumerations  
 <details>  
-<summary><h2>melon.net.RECV_ON</h2></summary>
+<summary><h2>melon.net.NOTIFY_</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L21)   
+
+Describes the type of notification for [melon.net.Notify](https://github.com/melonstuff/melonlib/wiki/melon.net#melonnetnotify)  
+| Name | Description |   
+| --- | --- |   
+| NOTIFY_OTHER | Custom notification |   
+| NOTIFY_SUCCESS | Successful response |   
+| NOTIFY_WARNING | Warning response |   
+| NOTIFY_FAILURE | Failure response |   
+| NOTIFY_INSUFFICIENT_PERMISSIONS | Insufficient permissions, duh |   
+</details>  
+  
+<details>  
+<summary><h2>melon.net.RECV_ON_</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L149)   
   
 | Name | Description |   
 | --- | --- |   
-| RECV_ONCLIENT | Recieve on the client |   
-| RECV_ONSERVER | Recieve on the server |   
-| RECV_ONSHARED | Recieve from both |   
+| RECV_ON_CLIENT | Recieve on the client |   
+| RECV_ON_SERVER | Recieve on the server |   
+| RECV_ON_SHARED | Recieve from both |   
 </details>  
   
 <details>  
-<summary><h2>melon.net.TYPE</h2></summary>
+<summary><h2>melon.net.TYPE_</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L169)   
   
 | Name | Description |   
 | --- | --- |   
-| TYPESTRING | String |   
-| TYPEINTEGER | I32 |   
-| TYPEFLOAT | Double |   
-| TYPEENUM | U8 |   
-| TYPEBOOL | Boolean |   
-| TYPEANGLE | Angle |   
-| TYPEVECTOR | Vector |   
-| TYPEENTITY | Entity |   
-| TYPEPLAYER | Player (sent via UserID) |   
-| TYPESCHEMA | Another NetSchema |   
-| TYPEARRAY | An array of primitives |   
+| TYPE_STRING | String |   
+| TYPE_INTEGER | I32 |   
+| TYPE_FLOAT | Double |   
+| TYPE_ENUM | U8 |   
+| TYPE_BOOL | Boolean |   
+| TYPE_ANGLE | Angle |   
+| TYPE_VECTOR | Vector |   
+| TYPE_ENTITY | Entity |   
+| TYPE_PLAYER | Player (sent via UserID) |   
+| TYPE_SCHEMA | Another NetSchema |   
+| TYPE_ARRAY | An array of primitives |   
 </details>  
   

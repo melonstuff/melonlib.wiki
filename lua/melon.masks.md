@@ -12,13 +12,13 @@ The source is the text, or the thing with alpha
 <summary><h2>melon.masks.And</h2></summary>
    
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L92)   
-<code>melon.masks.And(kind: melon.masks.KIND_)</code>  
+<code>melon.masks.And(kind: [melon.masks.KIND_](melon.masks.KIND_))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | kind | melon.masks.KIND_ | The kind of mask this is, remember this is not a number enum |   
+| 1 | kind | [melon.masks.KIND_](melon.masks.KIND_) | The kind of mask this is, remember this is not a number enum |   
 
 </details>  
 Renders the given kind of mask and continues the mask render
@@ -31,13 +31,13 @@ You still need to call End
 <summary><h2>melon.masks.End</h2></summary>
    
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L120)   
-<code>melon.masks.End(kind: melon.masks.KIND_, x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number))</code>  
+<code>melon.masks.End(kind: [melon.masks.KIND_](melon.masks.KIND_), x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | kind | melon.masks.KIND_ | The kind of mask this is, remember this is not a number enum |   
+| 1 | kind | [melon.masks.KIND_](melon.masks.KIND_) | The kind of mask this is, remember this is not a number enum |   
 | 2 | x | [number](https://wiki.facepunch.com/gmod/number) | The x coordinate to render the rectangle at, defaults to 0 |   
 | 3 | y | [number](https://wiki.facepunch.com/gmod/number) | The y coordinate to render the rectangle at, defaults to 0 |   
 | 4 | w | [number](https://wiki.facepunch.com/gmod/number) | The width of the rectangle to render |   
@@ -52,14 +52,14 @@ See the module declaration for an explaination
 <summary><h2>melon.masks.EndToTexture</h2></summary>
    
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L151)   
-<code>melon.masks.EndToTexture(tex: [ITexture](https://wiki.facepunch.com/gmod/ITexture), kind: melon.masks.KIND_)</code>  
+<code>melon.masks.EndToTexture(tex: [ITexture](https://wiki.facepunch.com/gmod/ITexture), kind: [melon.masks.KIND_](melon.masks.KIND_))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | tex | [ITexture](https://wiki.facepunch.com/gmod/ITexture) |  |   
-| 2 | kind | melon.masks.KIND_ | The kind of mask this is, remember this is not a number enum |   
+| 2 | kind | [melon.masks.KIND_](melon.masks.KIND_) | The kind of mask this is, remember this is not a number enum |   
 
 </details>  
 
@@ -88,14 +88,14 @@ See the module declaration for an explaination
   
 # Enumerations  
 <details>  
-<summary><h2>melon.masks.KIND</h2></summary>
+<summary><h2>melon.masks.KIND_</h2></summary>
    
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L49)   
 
 Determines the type of mask were rendering  
 | Name | Description |   
 | --- | --- |   
-| KINDCUT | Cuts the source out of the destination |   
-| KINDSTAMP | Cuts the destination out of the source |   
+| KIND_CUT | Cuts the source out of the destination |   
+| KIND_STAMP | Cuts the destination out of the source |   
 </details>  
   

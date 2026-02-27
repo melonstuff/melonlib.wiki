@@ -18,13 +18,13 @@ Generic unstyled button
 <summary><h2>melon.elements.Button:Click</h2></summary>
    
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L80)   
-<code>melon.elements.Button:Click(enum: MOUSE_, double?: [bool](https://wiki.facepunch.com/gmod/boolean))</code>  
+<code>melon.elements.Button:Click(enum: [MOUSE_](https://wiki.facepunch.com/gmod/MOUSE), double?: [bool](https://wiki.facepunch.com/gmod/boolean))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | enum | MOUSE_ | What was the MOUSE_ enum of the click |   
+| 1 | enum | [MOUSE_](https://wiki.facepunch.com/gmod/MOUSE) | What was the MOUSE_ enum of the click |   
 | 2 | double? | [bool](https://wiki.facepunch.com/gmod/boolean) | Was this click a double click |   
 
 </details>  
@@ -73,13 +73,13 @@ Called on left click, override this.
 <summary><h2>melon.elements.Button:CanClick</h2></summary>
    
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L67)   
-<code>melon.elements.Button:CanClick(enum: MOUSE_, double?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
+<code>melon.elements.Button:CanClick(enum: [MOUSE_](https://wiki.facepunch.com/gmod/MOUSE), double?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | enum | MOUSE_ | What was the MOUSE_ enum of the click |   
+| 1 | enum | [MOUSE_](https://wiki.facepunch.com/gmod/MOUSE) | What was the MOUSE_ enum of the click |   
 | 2 | double? | [bool](https://wiki.facepunch.com/gmod/boolean) | Was this click a double click |   
 #### Returns  
 | # | Name | Type | Description |   
@@ -96,13 +96,13 @@ Override this to determine whether or not to fire click events
 <summary><h2>melon.elements.Button:OtherClick</h2></summary>
    
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L125)   
-<code>melon.elements.Button:OtherClick(enum: MOUSE_, double?: [bool](https://wiki.facepunch.com/gmod/boolean))</code>  
+<code>melon.elements.Button:OtherClick(enum: [MOUSE_](https://wiki.facepunch.com/gmod/MOUSE), double?: [bool](https://wiki.facepunch.com/gmod/boolean))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | enum | MOUSE_ | What was the MOUSE_ enum of the click |   
+| 1 | enum | [MOUSE_](https://wiki.facepunch.com/gmod/MOUSE) | What was the MOUSE_ enum of the click |   
 | 2 | double? | [bool](https://wiki.facepunch.com/gmod/boolean) | Was this click a double click |   
 
 </details>  
@@ -411,12 +411,12 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
 | --- | --- | --- |   
 | ScrollAmount | [number](https://wiki.facepunch.com/gmod/number) | Current scroll pos in pixels |   
 | Canvas | [Panel](https://wiki.facepunch.com/gmod/Panel) | Current canvas panel |   
-| Horizontal | boolean | Is the scrollbar horizontal |   
+| Horizontal | [boolean](https://wiki.facepunch.com/gmod/boolean) | Is the scrollbar horizontal |   
 | OverflowAmount | [number](https://wiki.facepunch.com/gmod/number) | How much is the scrollbar currently overflowing, negative if up |   
 | iRealScrollAmount | [number](https://wiki.facepunch.com/gmod/number) | Internal, current real scroll position, interpolated |   
 | iGrabbed | [table](https://wiki.facepunch.com/gmod/table) | Internal, grab data |   
 | iGripColor | [Color](https://wiki.facepunch.com/gmod/Color) | Internal, grip color |   
-| iPanning | boolean | Internal, are we panning |   
+| iPanning | [boolean](https://wiki.facepunch.com/gmod/boolean) | Internal, are we panning |   
 <hr>
   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L241) <details open>  
@@ -516,10 +516,10 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
 | ScrollbarSize | [number](https://wiki.facepunch.com/gmod/number) | How wide should the scrollbars be |   
 | ScrollbarPad | [number](https://wiki.facepunch.com/gmod/number) | How much padding should the scrollbars have |   
 | ScrollbarMaxOverflow | [number](https://wiki.facepunch.com/gmod/number) | How much overflow in pixels should we allocate to the scrollbars, unscaled |   
-| PanningEnabled | boolean | Should we allow panning on the scrollbars with middle mouse button note you need to call :Pan() yourself |   
+| PanningEnabled | [boolean](https://wiki.facepunch.com/gmod/boolean) | Should we allow panning on the scrollbars with middle mouse button note you need to call :Pan() yourself |   
 | Canvas | [Panel](https://wiki.facepunch.com/gmod/Panel) | Canvas panel |   
-| VerticalScrollEnabled | boolean | Should we allow vertical scrolling |   
-| HorizontalScrollEnabled | boolean | Should we allow horizontal scrolling |   
+| VerticalScrollEnabled | [boolean](https://wiki.facepunch.com/gmod/boolean) | Should we allow vertical scrolling |   
+| HorizontalScrollEnabled | [boolean](https://wiki.facepunch.com/gmod/boolean) | Should we allow horizontal scrolling |   
 <hr>
   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollpanel.lua#L116) <details open>  
@@ -597,14 +597,14 @@ Handles applying animation progress, read the source before replacing the Paint 
 <summary><h2>melon.elements.Tabs:AddFutureTab</h2></summary>
    
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L62)   
-<code>melon.elements.Tabs:AddFutureTab(name: [any](https://wiki.facepunch.com/gmod/any), fn: func(self) -> tab)</code>  
+<code>melon.elements.Tabs:AddFutureTab(name: [any](https://wiki.facepunch.com/gmod/any), fn: [func](https://wiki.facepunch.com/gmod/function)(name: [self](melon.elements.Tabs)) -> tab)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | name | [any](https://wiki.facepunch.com/gmod/any) | Identifier for the tab |   
-| 2 | fn | func(self) -> tab | Function to run to generate the tab |   
+| 2 | fn | [func](https://wiki.facepunch.com/gmod/function)(name: [self](melon.elements.Tabs)) -> tab | Function to run to generate the tab |   
 
 </details>  
 
@@ -646,6 +646,26 @@ Adds the given panel as a tab with the name given to the handler
 </details>  
   
 # Panels  
+<details open>  
+<summary><h2>Melon:RichText</h2></summary>
+   
+[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_richtext.lua#L18)   
+
+A RichText renderer and layout system  
+> [!NOTE]  
+> This is a Panel, it can be created using `vgui.Create("Melon:RichText")`. Its `PANEL` metatable can be accessed with `melon.elements.RichText`   
+#### Accessors  
+All of these values have `Set*`/`Get*` methods for them. They can also be indexed by their name, `object.*`  
+| Name | Type | Comment |   
+| --- | --- | --- |   
+| Color | [Color](https://wiki.facepunch.com/gmod/Color) | Color of the tetx |   
+| Font | [string](https://wiki.facepunch.com/gmod/string) | Font of the text |   
+| Underline | [number](https://wiki.facepunch.com/gmod/number) | Should the text be underlined If so, how far should it be from the text baseline, scaled. |   
+| Strikethrough | [bool](https://wiki.facepunch.com/gmod/boolean) | Should the text be struck through |   
+| Interactable | [fn](https://wiki.facepunch.com/gmod/function) | Function to run on text click |   
+| Custom | [fn](https://wiki.facepunch.com/gmod/function) | Function to run instead of rendering the text |   
+</details>  
+  
 <details open>  
 <summary><h2>Melon:TextEntry</h2></summary>
    

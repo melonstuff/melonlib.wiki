@@ -100,17 +100,17 @@ Returns the next value in the iterator
 <summary><h2>melon.iter.ReverseArgs</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L182)   
-<code>melon.iter.ReverseArgs() -> </code>  
+<code>melon.iter.ReverseArgs([any](https://wiki.facepunch.com/gmod/any)...) -> [any](https://wiki.facepunch.com/gmod/any)...</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 |  |  | Args to reverse |   
+| 1 | any | [any](https://wiki.facepunch.com/gmod/any)... | Args to reverse |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 |  |  | Reversed arguments |   
+| 1 | any | [any](https://wiki.facepunch.com/gmod/any)... | Reversed arguments |   
 
 </details>  
 

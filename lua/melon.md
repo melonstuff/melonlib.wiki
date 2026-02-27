@@ -4,7 +4,7 @@
 > [!IMPORTANT]  
 > This module is undocumented, realm information might not be accurate.  
   
-[melon.thirdparty](https://github.com/melonstuff/melonlib/wiki/melon.thirdparty) - [melon.noise](https://github.com/melonstuff/melonlib/wiki/melon.noise) - [melon.PanelDevSuite](https://github.com/melonstuff/melonlib/wiki/melon.PanelDevSuite) - [melon.masks](https://github.com/melonstuff/melonlib/wiki/melon.masks) - [melon.http](https://github.com/melonstuff/melonlib/wiki/melon.http) - [melon.net](https://github.com/melonstuff/melonlib/wiki/melon.net) - [melon.tool](https://github.com/melonstuff/melonlib/wiki/melon.tool) - [melon.panels](https://github.com/melonstuff/melonlib/wiki/melon.panels) - [melon.iter](https://github.com/melonstuff/melonlib/wiki/melon.iter) - [melon.colors](https://github.com/melonstuff/melonlib/wiki/melon.colors) - [melon.text](https://github.com/melonstuff/melonlib/wiki/melon.text) - [melon.math](https://github.com/melonstuff/melonlib/wiki/melon.math) - [melon.table](https://github.com/melonstuff/melonlib/wiki/melon.table) - [melon.lua](https://github.com/melonstuff/melonlib/wiki/melon.lua) - [melon.char](https://github.com/melonstuff/melonlib/wiki/melon.char) - [melon.stencil](https://github.com/melonstuff/melonlib/wiki/melon.stencil) - [melon.str](https://github.com/melonstuff/melonlib/wiki/melon.str) - [melon.sql](https://github.com/melonstuff/melonlib/wiki/melon.sql) - [melon.elements](https://github.com/melonstuff/melonlib/wiki/melon.elements) - [melon.string](https://github.com/melonstuff/melonlib/wiki/melon.string)  
+[melon.thirdparty](https://github.com/melonstuff/melonlib/wiki/melon.thirdparty) - [melon.noise](https://github.com/melonstuff/melonlib/wiki/melon.noise) - [melon.PanelDevSuite](https://github.com/melonstuff/melonlib/wiki/melon.PanelDevSuite) - [melon.masks](https://github.com/melonstuff/melonlib/wiki/melon.masks) - [melon.http](https://github.com/melonstuff/melonlib/wiki/melon.http) - [melon.net](https://github.com/melonstuff/melonlib/wiki/melon.net) - [melon.tool](https://github.com/melonstuff/melonlib/wiki/melon.tool) - [melon.panels](https://github.com/melonstuff/melonlib/wiki/melon.panels) - [melon.colors](https://github.com/melonstuff/melonlib/wiki/melon.colors) - [melon.text](https://github.com/melonstuff/melonlib/wiki/melon.text) - [melon.iter](https://github.com/melonstuff/melonlib/wiki/melon.iter) - [melon.math](https://github.com/melonstuff/melonlib/wiki/melon.math) - [melon.table](https://github.com/melonstuff/melonlib/wiki/melon.table) - [melon.lua](https://github.com/melonstuff/melonlib/wiki/melon.lua) - [melon.char](https://github.com/melonstuff/melonlib/wiki/melon.char) - [melon.stencil](https://github.com/melonstuff/melonlib/wiki/melon.stencil) - [melon.str](https://github.com/melonstuff/melonlib/wiki/melon.str) - [melon.sql](https://github.com/melonstuff/melonlib/wiki/melon.sql) - [melon.elements](https://github.com/melonstuff/melonlib/wiki/melon.elements) - [melon.string](https://github.com/melonstuff/melonlib/wiki/melon.string)  
 # Members  
 <details>  
 <summary><h2>melon.InvalidImage</h2></summary>
@@ -20,6 +20,14 @@ Material for loading images
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_logging.lua#L9)   
 
 List of all log types  
+</details>  
+  
+<details>  
+<summary><h2>melon.Modules</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L9)   
+
+Table of all [melon.MODULEOBJ](https://github.com/melonstuff/melonlib/wiki/melon.MODULEOBJ)'s loaded  
 </details>  
   
 # Functions  
@@ -54,7 +62,7 @@ Good replacement for AccessorFunc
 <summary><h2>melon.AccessorFunc</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_accessors.lua#L88)   
-<code>melon.AccessorFunc(table: [table](https://wiki.facepunch.com/gmod/table), name: [string](https://wiki.facepunch.com/gmod/string), default: [any](https://wiki.facepunch.com/gmod/any), type: TYPE_)</code>  
+<code>melon.AccessorFunc(table: [table](https://wiki.facepunch.com/gmod/table), name: [string](https://wiki.facepunch.com/gmod/string), default: [any](https://wiki.facepunch.com/gmod/any), type: [TYPE_](https://wiki.facepunch.com/gmod/TYPE))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -63,7 +71,7 @@ Good replacement for AccessorFunc
 | 1 | table | [table](https://wiki.facepunch.com/gmod/table) | Table to add the accessor to |   
 | 2 | name | [string](https://wiki.facepunch.com/gmod/string) | String name of the key |   
 | 3 | default | [any](https://wiki.facepunch.com/gmod/any) | Default value of the accessor key |   
-| 4 | type | TYPE_ | Type of the accessor |   
+| 4 | type | [TYPE_](https://wiki.facepunch.com/gmod/TYPE) | Type of the accessor |   
 
 </details>  
 Adds an accessor function to the given table and sets the default if needed
@@ -86,13 +94,13 @@ Dont use this
 <summary><h2>melon.AddDynamicLogHandler</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_logging.lua#L34)   
-<code>melon.AddDynamicLogHandler(log: func([table](https://wiki.facepunch.com/gmod/table))) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
+<code>melon.AddDynamicLogHandler(log: [func](https://wiki.facepunch.com/gmod/function)(log: [table](https://wiki.facepunch.com/gmod/table))) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | log | func([table](https://wiki.facepunch.com/gmod/table)) | Function to call when logging, called with logdata |   
+| 1 | log | [func](https://wiki.facepunch.com/gmod/function)(log: [table](https://wiki.facepunch.com/gmod/table)) | Function to call when logging, called with logdata |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -107,14 +115,14 @@ Adds a log handler which just appends to the previous logtypes, returns the leve
 <summary><h2>melon.AddLogHandler</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_logging.lua#L22)   
-<code>melon.AddLogHandler(level: [number](https://wiki.facepunch.com/gmod/number), log: func([table](https://wiki.facepunch.com/gmod/table)))</code>  
+<code>melon.AddLogHandler(level: [number](https://wiki.facepunch.com/gmod/number), log: [func](https://wiki.facepunch.com/gmod/function)(level: [table](https://wiki.facepunch.com/gmod/table)))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | level | [number](https://wiki.facepunch.com/gmod/number) | Number, log level |   
-| 2 | log | func([table](https://wiki.facepunch.com/gmod/table)) | Function to call when logging, called with logdata |   
+| 2 | log | [func](https://wiki.facepunch.com/gmod/function)(level: [table](https://wiki.facepunch.com/gmod/table)) | Function to call when logging, called with logdata |   
 
 </details>  
 
@@ -124,7 +132,7 @@ Adds a log handler
 <details open>  
 <summary><h2>melon.Advise</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_advise.lua#L57)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_advise.lua#L85)   
 <code>melon.Advise(text: [string](https://wiki.facepunch.com/gmod/string), length: [number](https://wiki.facepunch.com/gmod/number), color: [Color](https://wiki.facepunch.com/gmod/Color), font: [string](https://wiki.facepunch.com/gmod/string), x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), xmul: [number](https://wiki.facepunch.com/gmod/number), ymul: [number](https://wiki.facepunch.com/gmod/number), dist: [number](https://wiki.facepunch.com/gmod/number)) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -153,14 +161,14 @@ Quickly creates a new "advisory", quick UI feedback
 <details open>  
 <summary><h2>melon.AdviseX</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_advise.lua#L13)   
-<code>melon.AdviseX(advise: melon.AdviseInfo) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_advise.lua#L40)   
+<code>melon.AdviseX(advise: [melon.ADVISEINFO](melon.ADVISEINFO)) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | advise | melon.AdviseInfo | The advisory info |   
+| 1 | advise | [melon.ADVISEINFO](melon.ADVISEINFO) | The advisory info |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -175,7 +183,7 @@ Creates a new "advisory", quick UI feedback
 <summary><h2>melon.Assert</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_logging.lua#L90)   
-<code>melon.Assert(expr?: [bool](https://wiki.facepunch.com/gmod/boolean), fmt: [string](https://wiki.facepunch.com/gmod/string), [any](https://wiki.facepunch.com/gmod/any)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
+<code>melon.Assert(expr?: [bool](https://wiki.facepunch.com/gmod/boolean), fmt: [string](https://wiki.facepunch.com/gmod/string), [any](https://wiki.facepunch.com/gmod/any)...) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -183,7 +191,7 @@ Creates a new "advisory", quick UI feedback
 | --- | --- | --- | --- |   
 | 1 | expr? | [bool](https://wiki.facepunch.com/gmod/boolean) | Did this expression pass Must be true to pass |   
 | 2 | fmt | [string](https://wiki.facepunch.com/gmod/string) | Format string error if we failed |   
-| 3 | any | [any](https://wiki.facepunch.com/gmod/any) | Arguments to pass to the formatter |   
+| 3 | any | [any](https://wiki.facepunch.com/gmod/any)... | Arguments to pass to the formatter |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -198,7 +206,7 @@ Asserts that the expression is explicitly true, truey is not accepted.
 <summary><h2>melon.AssertEq</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_logging.lua#L111)   
-<code>melon.AssertEq(lhs: [any](https://wiki.facepunch.com/gmod/any), rhs: [any](https://wiki.facepunch.com/gmod/any), fmt?: [string](https://wiki.facepunch.com/gmod/string), [any](https://wiki.facepunch.com/gmod/any)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
+<code>melon.AssertEq(lhs: [any](https://wiki.facepunch.com/gmod/any), rhs: [any](https://wiki.facepunch.com/gmod/any), fmt?: [string](https://wiki.facepunch.com/gmod/string), [any](https://wiki.facepunch.com/gmod/any)...) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -207,7 +215,7 @@ Asserts that the expression is explicitly true, truey is not accepted.
 | 1 | lhs | [any](https://wiki.facepunch.com/gmod/any) | Left hand side value to compare |   
 | 2 | rhs | [any](https://wiki.facepunch.com/gmod/any) | Right hand side value to compare |   
 | 3 | fmt? | [string](https://wiki.facepunch.com/gmod/string) | Format string error if we failed |   
-| 4 | any | [any](https://wiki.facepunch.com/gmod/any) | Additional arguments to pass to the formatter |   
+| 4 | any | [any](https://wiki.facepunch.com/gmod/any)... | Additional arguments to pass to the formatter |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -251,15 +259,15 @@ Deserialized a table serialized with [melon.QuickSerialize](https://github.com/m
 <summary><h2>melon.Debug</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L13)   
-<code>melon.Debug(f: func, clr?: [bool](https://wiki.facepunch.com/gmod/boolean), args: ) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
+<code>melon.Debug(f: [func](https://wiki.facepunch.com/gmod/function), clr?: [bool](https://wiki.facepunch.com/gmod/boolean), args: [any](https://wiki.facepunch.com/gmod/any)...) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | f | func | Function to call on hot refresh |   
+| 1 | f | [func](https://wiki.facepunch.com/gmod/function) | Function to call on hot refresh |   
 | 2 | clr? | [bool](https://wiki.facepunch.com/gmod/boolean) | Clear the console before executing |   
-| 3 | args |  | Arguments to pass to the given function |   
+| 3 | args | [any](https://wiki.facepunch.com/gmod/any)... | Arguments to pass to the given function |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -283,7 +291,7 @@ Warn that the function being called is deprecated
 <summary><h2>melon.DebugHook</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L295)   
-<code>melon.DebugHook(enabled?: [bool](https://wiki.facepunch.com/gmod/boolean), hook: [string](https://wiki.facepunch.com/gmod/string), fn: function)</code>  
+<code>melon.DebugHook(enabled?: [bool](https://wiki.facepunch.com/gmod/boolean), hook: [string](https://wiki.facepunch.com/gmod/string), fn: [function](https://wiki.facepunch.com/gmod/function))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -291,7 +299,7 @@ Warn that the function being called is deprecated
 | --- | --- | --- | --- |   
 | 1 | enabled? | [bool](https://wiki.facepunch.com/gmod/boolean) | Is this enabled |   
 | 2 | hook | [string](https://wiki.facepunch.com/gmod/string) | Hook to hook onto |   
-| 3 | fn | function | Function to set the hook to |   
+| 3 | fn | [function](https://wiki.facepunch.com/gmod/function) | Function to set the hook to |   
 
 </details>  
 
@@ -319,14 +327,14 @@ This is useful for RenderTarget or Material names where you want to create a new
 <summary><h2>melon.DebugKeybind</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L338)   
-<code>melon.DebugKeybind(key: KEY_, fn: function)</code>  
+<code>melon.DebugKeybind(key: [KEY_](https://wiki.facepunch.com/gmod/KEY), fn: [function](https://wiki.facepunch.com/gmod/function))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | key | KEY_ | KEY_ enum to hook |   
-| 2 | fn | function | Function to call on press |   
+| 1 | key | [KEY_](https://wiki.facepunch.com/gmod/KEY) | KEY_ enum to hook |   
+| 2 | fn | [function](https://wiki.facepunch.com/gmod/function) | Function to call on press |   
 
 </details>  
 
@@ -337,15 +345,15 @@ Adds a debug keybind, this is overriden on file save so you can only have one
 <summary><h2>melon.DebugNamed</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L418)   
-<code>melon.DebugNamed(name: [string](https://wiki.facepunch.com/gmod/string), fn: func, va: [any](https://wiki.facepunch.com/gmod/any))</code>  
+<code>melon.DebugNamed(name: [string](https://wiki.facepunch.com/gmod/string), fn: [func](https://wiki.facepunch.com/gmod/function), va: [any](https://wiki.facepunch.com/gmod/any)...)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | name | [string](https://wiki.facepunch.com/gmod/string) | Name of the debug test |   
-| 2 | fn | func | Function to call |   
-| 3 | va | [any](https://wiki.facepunch.com/gmod/any) | Arguments to pass |   
+| 2 | fn | [func](https://wiki.facepunch.com/gmod/function) | Function to call |   
+| 3 | va | [any](https://wiki.facepunch.com/gmod/any)... | Arguments to pass |   
 
 </details>  
 
@@ -372,15 +380,15 @@ Registers or calls (if no fn is provided) a "named debug" test, for convenient r
 <summary><h2>melon.DebugOnce</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L82)   
-<code>melon.DebugOnce(f: func, clr?: [bool](https://wiki.facepunch.com/gmod/boolean), args: ) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
+<code>melon.DebugOnce(f: [func](https://wiki.facepunch.com/gmod/function), clr?: [bool](https://wiki.facepunch.com/gmod/boolean), args: [any](https://wiki.facepunch.com/gmod/any)...) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | f | func | Function to call on hot refresh |   
+| 1 | f | [func](https://wiki.facepunch.com/gmod/function) | Function to call on hot refresh |   
 | 2 | clr? | [bool](https://wiki.facepunch.com/gmod/boolean) | Clear the console before executing |   
-| 3 | args |  | Arguments to pass to the given function |   
+| 3 | args | [any](https://wiki.facepunch.com/gmod/any)... | Arguments to pass to the given function |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -395,14 +403,14 @@ Identical to [melon.Debug](https://github.com/melonstuff/melonlib/wiki/melon#mel
 <summary><h2>melon.DebugPanel</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L109)   
-<code>melon.DebugPanel(name: [string](https://wiki.facepunch.com/gmod/string), fun: func)</code>  
+<code>melon.DebugPanel(name: [string](https://wiki.facepunch.com/gmod/string), fun: [func](https://wiki.facepunch.com/gmod/function))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | name | [string](https://wiki.facepunch.com/gmod/string) | Panel name registered with [vgui.Register] |   
-| 2 | fun | func | Function thats called with the panel as its only argument |   
+| 2 | fun | [func](https://wiki.facepunch.com/gmod/function) | Function thats called with the panel as its only argument |   
 
 </details>  
 
@@ -413,14 +421,14 @@ Creates a debug panel containing the given function, lay this out in fun()
 <summary><h2>melon.DebugPanel2</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_panel_dev_suite.lua#L45)   
-<code>melon.DebugPanel2(name: [string](https://wiki.facepunch.com/gmod/string), fun: func)</code>  
+<code>melon.DebugPanel2(name: [string](https://wiki.facepunch.com/gmod/string), fun: [func](https://wiki.facepunch.com/gmod/function))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | name | [string](https://wiki.facepunch.com/gmod/string) | Panel name registered with [vgui.Register] |   
-| 2 | fun | func | Function thats called with the panel as its only argument |   
+| 2 | fun | [func](https://wiki.facepunch.com/gmod/function) | Function thats called with the panel as its only argument |   
 
 </details>  
 
@@ -468,7 +476,7 @@ Gets a player for debug use
 <summary><h2>melon.DebugRun</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L324)   
-<code>melon.DebugRun(id: [string](https://wiki.facepunch.com/gmod/string), name: [string](https://wiki.facepunch.com/gmod/string), args: [any](https://wiki.facepunch.com/gmod/any)) -> [any](https://wiki.facepunch.com/gmod/any)</code>  
+<code>melon.DebugRun(id: [string](https://wiki.facepunch.com/gmod/string), name: [string](https://wiki.facepunch.com/gmod/string), args: [any](https://wiki.facepunch.com/gmod/any)...) -> [any](https://wiki.facepunch.com/gmod/any)...</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -476,11 +484,11 @@ Gets a player for debug use
 | --- | --- | --- | --- |   
 | 1 | id | [string](https://wiki.facepunch.com/gmod/string) | Hook to run |   
 | 2 | name | [string](https://wiki.facepunch.com/gmod/string) | Hook name to run |   
-| 3 | args | [any](https://wiki.facepunch.com/gmod/any) | Any values to give to the hook |   
+| 3 | args | [any](https://wiki.facepunch.com/gmod/any)... | Any values to give to the hook |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | ret | [any](https://wiki.facepunch.com/gmod/any) | Any return values |   
+| 1 | ret | [any](https://wiki.facepunch.com/gmod/any)... | Any return values |   
 
 </details>  
 
@@ -491,13 +499,13 @@ Runs a Hook debug
 <summary><h2>melon.DebugSlider</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L561)   
-<code>melon.DebugSlider(fn: function, speed: [number](https://wiki.facepunch.com/gmod/number))</code>  
+<code>melon.DebugSlider(fn: [function](https://wiki.facepunch.com/gmod/function), speed: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | fn | function | Function to call when the slider changes |   
+| 1 | fn | [function](https://wiki.facepunch.com/gmod/function) | Function to call when the slider changes |   
 | 2 | speed | [number](https://wiki.facepunch.com/gmod/number) | Play speed, defaults to 2 |   
 
 </details>  
@@ -509,17 +517,17 @@ Creates a slider panel to debug animations
 <summary><h2>melon.DebugWrap</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L66)   
-<code>melon.DebugWrap(fn: func) -> func</code>  
+<code>melon.DebugWrap(fn: [func](https://wiki.facepunch.com/gmod/function)) -> [func](https://wiki.facepunch.com/gmod/function)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | fn | func | Function to wrap Debug around |   
+| 1 | fn | [func](https://wiki.facepunch.com/gmod/function) | Function to wrap Debug around |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | fn | func | Wrapped function |   
+| 1 | fn | [func](https://wiki.facepunch.com/gmod/function) | Wrapped function |   
 
 </details>  
 
@@ -641,14 +649,14 @@ Identical to [melon.DrawImage](https://github.com/melonstuff/melonlib/wiki/melon
 <summary><h2>melon.DrawPanelBlur</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_blur.lua#L40)   
-<code>melon.DrawPanelBlur(panel: [panel](https://wiki.facepunch.com/gmod/Panel), passes: type)</code>  
+<code>melon.DrawPanelBlur(panel: [panel](https://wiki.facepunch.com/gmod/Panel), passes: [type](https://wiki.facepunch.com/gmod/TYPE))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | panel | [panel](https://wiki.facepunch.com/gmod/Panel) | Panel to draw the blur on |   
-| 2 | passes | type | How many passes to run, basically the strength of the blur |   
+| 2 | passes | [type](https://wiki.facepunch.com/gmod/TYPE) | How many passes to run, basically the strength of the blur |   
 
 </details>  
 
@@ -659,15 +667,15 @@ Draws blur based on a given panels dimensions
 <summary><h2>melon.Find</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L71)   
-<code>melon.Find(iter: func, t: [table](https://wiki.facepunch.com/gmod/table), fn: func) -> [any](https://wiki.facepunch.com/gmod/any)</code>  
+<code>melon.Find(iter: [func](https://wiki.facepunch.com/gmod/function), t: [table](https://wiki.facepunch.com/gmod/table), fn: [func](https://wiki.facepunch.com/gmod/function)) -> [any](https://wiki.facepunch.com/gmod/any)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | iter | func | The iterator function to use. |   
+| 1 | iter | [func](https://wiki.facepunch.com/gmod/function) | The iterator function to use. |   
 | 2 | t | [table](https://wiki.facepunch.com/gmod/table) | The table to search in. |   
-| 3 | fn | func | The reducer function. The function is passed the value, the key, and returns a boolean. |   
+| 3 | fn | [func](https://wiki.facepunch.com/gmod/function) | The reducer function. The function is passed the value, the key, and returns a boolean. |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -681,7 +689,7 @@ Loops through `t` using `iter` and tests each element with `fn`. The first to re
 <details open>  
 <summary><h2>melon.Font</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L21)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L20)   
 <code>melon.Font(size: [number](https://wiki.facepunch.com/gmod/number), font: [string](https://wiki.facepunch.com/gmod/string), weight: [number](https://wiki.facepunch.com/gmod/number)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -704,7 +712,7 @@ For use in 2d rendering hooks, create a font if it doesnt exist with the given s
 <details open>  
 <summary><h2>melon.FontGenerator</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L122)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L119)   
 <code>melon.FontGenerator(font: [string](https://wiki.facepunch.com/gmod/string)) -> [melon.FontGeneratorObject](melon.FontGeneratorObject)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -807,7 +815,7 @@ Gets a players avatar image from the cache if it exists and initiates downloadin
 <summary><h2>melon.GradientBuilder</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_gradients.lua#L345)   
-<code>melon.GradientBuilder(id: [any](https://wiki.facepunch.com/gmod/any), colors: [table](https://wiki.facepunch.com/gmod/table)) -> gradbuilder</code>  
+<code>melon.GradientBuilder(id: [any](https://wiki.facepunch.com/gmod/any), colors: [table](https://wiki.facepunch.com/gmod/table)) -> [melon.GradientBuilderObj](melon.GradientBuilderObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -818,10 +826,10 @@ Gets a players avatar image from the cache if it exists and initiates downloadin
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | builder | gradbuilder | The gradient builder object |   
+| 1 | builder | [melon.GradientBuilderObj](melon.GradientBuilderObj) | The gradient builder object |   
 
 </details>  
-Creates a invalidlink(gradbuilder) object
+Creates a [melon.GradientBuilderObj](https://github.com/melonstuff/melonlib/wiki/melon.GradientBuilderObj) object
 The following example creates an image that looks like:
 !invalidlink(img)(https://i.imgur.com/Nno9xEz.png)  
   
@@ -863,15 +871,15 @@ Creates a [melon.GridObject](https://github.com/melonstuff/melonlib/wiki/melon.G
 <summary><h2>melon.GroupBy</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L90)   
-<code>melon.GroupBy(iter: func, t: [table](https://wiki.facepunch.com/gmod/table), fn: func) -> [any](https://wiki.facepunch.com/gmod/any)</code>  
+<code>melon.GroupBy(iter: [func](https://wiki.facepunch.com/gmod/function), t: [table](https://wiki.facepunch.com/gmod/table), fn: [func](https://wiki.facepunch.com/gmod/function)) -> [any](https://wiki.facepunch.com/gmod/any)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | iter | func | The iterator function to use. |   
+| 1 | iter | [func](https://wiki.facepunch.com/gmod/function) | The iterator function to use. |   
 | 2 | t | [table](https://wiki.facepunch.com/gmod/table) | The table to group. |   
-| 3 | fn | func | The reducer function. The function is passed the value, the key, and returns a boolean. |   
+| 3 | fn | [func](https://wiki.facepunch.com/gmod/function) | The reducer function. The function is passed the value, the key, and returns a boolean. |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -903,14 +911,14 @@ Queues an HTTP request to run whenever available
 <summary><h2>melon.Image</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_images.lua#L23)   
-<code>melon.Image(url: [string](https://wiki.facepunch.com/gmod/string), callback: func)</code>  
+<code>melon.Image(url: [string](https://wiki.facepunch.com/gmod/string), callback: [func](https://wiki.facepunch.com/gmod/function))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | url | [string](https://wiki.facepunch.com/gmod/string) | URL to the image to download |   
-| 2 | callback | func | Function to be called when download finished/image retrieved, called with IMaterial |   
+| 2 | callback | [func](https://wiki.facepunch.com/gmod/function) | Function to be called when download finished/image retrieved, called with IMaterial |   
 
 </details>  
 
@@ -963,15 +971,15 @@ Tests if an object is a promise error
 <summary><h2>melon.JMap</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L34)   
-<code>melon.JMap(iter: func, t: [table](https://wiki.facepunch.com/gmod/table), fn: func) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
+<code>melon.JMap(iter: [func](https://wiki.facepunch.com/gmod/function), t: [table](https://wiki.facepunch.com/gmod/table), fn: [func](https://wiki.facepunch.com/gmod/function)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | iter | func | The iterator function to use. |   
+| 1 | iter | [func](https://wiki.facepunch.com/gmod/function) | The iterator function to use. |   
 | 2 | t | [table](https://wiki.facepunch.com/gmod/table) | The table to map. |   
-| 3 | fn | func | The mapping function. The function is passed the value then the key, and is expected to return a new value. |   
+| 3 | fn | [func](https://wiki.facepunch.com/gmod/function) | The mapping function. The function is passed the value then the key, and is expected to return a new value. |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -986,13 +994,13 @@ Maps a table to a new table, calling `fn` with every key/value pair.
 <summary><h2>melon.Join</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L114)   
-<code>melon.Join(iter: func, t: [table](https://wiki.facepunch.com/gmod/table), sep: [string](https://wiki.facepunch.com/gmod/string)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
+<code>melon.Join(iter: [func](https://wiki.facepunch.com/gmod/function), t: [table](https://wiki.facepunch.com/gmod/table), sep: [string](https://wiki.facepunch.com/gmod/string)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | iter | func | The iterator function to use. |   
+| 1 | iter | [func](https://wiki.facepunch.com/gmod/function) | The iterator function to use. |   
 | 2 | t | [table](https://wiki.facepunch.com/gmod/table) | The table to join. |   
 | 3 | sep | [string](https://wiki.facepunch.com/gmod/string) | The reducer function. The function is passed the value, the key, and returns a boolean. |   
 #### Returns  
@@ -1029,7 +1037,7 @@ Inverts a tables keys and values (invalidlink(k) = v) into (invalidlink(v) = k) 
 <details open>  
 <summary><h2>melon.KillAdvise</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_advise.lua#L78)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_advise.lua#L106)   
 <code>melon.KillAdvise(id: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -1046,7 +1054,7 @@ Removes the given advisory immediately
 <details open>  
 <summary><h2>melon.LoadModule</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L69)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L84)   
 <code>melon.LoadModule(folder: [string](https://wiki.facepunch.com/gmod/string))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -1064,7 +1072,7 @@ Loads a module from modules/ dynamically, reading __init__ and everything else.
 <summary><h2>melon.Log</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_logging.lua#L51)   
-<code>melon.Log(level: [number](https://wiki.facepunch.com/gmod/number), fmt: [string](https://wiki.facepunch.com/gmod/string), fmtargs: [any](https://wiki.facepunch.com/gmod/any))</code>  
+<code>melon.Log(level: [number](https://wiki.facepunch.com/gmod/number), fmt: [string](https://wiki.facepunch.com/gmod/string), fmtargs: [any](https://wiki.facepunch.com/gmod/any)...)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -1072,7 +1080,7 @@ Loads a module from modules/ dynamically, reading __init__ and everything else.
 | --- | --- | --- | --- |   
 | 1 | level | [number](https://wiki.facepunch.com/gmod/number) | The log level |   
 | 2 | fmt | [string](https://wiki.facepunch.com/gmod/string) | String format to log |   
-| 3 | fmtargs | [any](https://wiki.facepunch.com/gmod/any) | Arguments for the formatter |   
+| 3 | fmtargs | [any](https://wiki.facepunch.com/gmod/any)... | Arguments for the formatter |   
 
 </details>  
 
@@ -1082,8 +1090,8 @@ Formats and logs a message, also calls the hook `Melon:Log` with the logdata
 <details open>  
 <summary><h2>melon.MODULE</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L13)   
-<code>melon.MODULE(name: [string](https://wiki.facepunch.com/gmod/string)) -> melon.ModuleObject</code>  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L19)   
+<code>melon.MODULE(name: [string](https://wiki.facepunch.com/gmod/string)) -> [melon.MODULEOBJ](melon.MODULEOBJ)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -1093,25 +1101,25 @@ Formats and logs a message, also calls the hook `Melon:Log` with the logdata
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | mod | melon.ModuleObject | Module object of the name |   
+| 1 | mod | [melon.MODULEOBJ](melon.MODULEOBJ) | Module object of the name |   
 
 </details>  
 
-Get the invalidlink(melon.ModuleObject) of the given name if it exists.  
+Get the [melon.MODULEOBJ](https://github.com/melonstuff/melonlib/wiki/melon.MODULEOBJ) of the given name if it exists.  
 </details>  
   
 <details open>  
 <summary><h2>melon.Map</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L11)   
-<code>melon.Map(tbl: [table](https://wiki.facepunch.com/gmod/table), fn: func) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
+<code>melon.Map(tbl: [table](https://wiki.facepunch.com/gmod/table), fn: [func](https://wiki.facepunch.com/gmod/function)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | tbl | [table](https://wiki.facepunch.com/gmod/table) | Table to map |   
-| 2 | fn | func | Function that takes k,v and returns a new k,v |   
+| 2 | fn | [func](https://wiki.facepunch.com/gmod/function) | Function that takes k,v and returns a new k,v |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -1165,13 +1173,13 @@ Creates a new [melon.STREAM](https://github.com/melonstuff/melonlib/wiki/melon.S
 <summary><h2>melon.Pack</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L166)   
-<code>melon.Pack(args: varargs) -> [number](https://wiki.facepunch.com/gmod/number), [table](https://wiki.facepunch.com/gmod/table)</code>  
+<code>melon.Pack(args: [any](https://wiki.facepunch.com/gmod/any)...) -> [number](https://wiki.facepunch.com/gmod/number), [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | args | varargs | The varargs to pack. |   
+| 1 | args | [any](https://wiki.facepunch.com/gmod/any)... | The varargs to pack. |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -1211,8 +1219,8 @@ If no options are given, accepts all
 <details open>  
 <summary><h2>melon.ParseURL</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_url_parse.lua#L64)   
-<code>melon.ParseURL(url: [string](https://wiki.facepunch.com/gmod/string)) -> melon.URL</code>  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_url_parse.lua#L65)   
+<code>melon.ParseURL(url: [string](https://wiki.facepunch.com/gmod/string)) -> [melon.URL](melon.URL)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -1222,10 +1230,10 @@ If no options are given, accepts all
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | url | melon.URL | The parsed URL object |   
+| 1 | url | [melon.URL](melon.URL) | The parsed URL object |   
 
 </details>  
-Parses a string URL into a invalidlink(melon.URL) object or nil if it failed
+Parses a string URL into a [melon.URL](https://github.com/melonstuff/melonlib/wiki/melon.URL) object or nil if it failed
 This function is slow, cache its results, also its only really designed for http/https URLs  
 </details>  
   
@@ -1254,13 +1262,13 @@ Parses a string in the format major.minor.patch, 1.0.0, 45.56.67 into the versio
 <summary><h2>melon.PostLoad</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_postload.lua#L12)   
-<code>melon.PostLoad(fn: func)</code>  
+<code>melon.PostLoad(fn: [func](https://wiki.facepunch.com/gmod/function))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | fn | func | Function to call post load |   
+| 1 | fn | [func](https://wiki.facepunch.com/gmod/function) | Function to call post load |   
 
 </details>  
 
@@ -1270,7 +1278,7 @@ Call a function post load, needed because of load order issues
 <details open>  
 <summary><h2>melon.ProcessExtras</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L35) ![internal](./images/internal.png)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L50) ![internal](./images/internal.png)   
 <code>melon.ProcessExtras()</code>  
 
 Processes the `extras` parameter of a Module Manifest  
@@ -1375,15 +1383,15 @@ format is key::'value;key2::'value2;
 <summary><h2>melon.Reduce</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L53)   
-<code>melon.Reduce(iter: func, t: [table](https://wiki.facepunch.com/gmod/table), fn: func, initial_value: [any](https://wiki.facepunch.com/gmod/any)) -> [any](https://wiki.facepunch.com/gmod/any)</code>  
+<code>melon.Reduce(iter: [func](https://wiki.facepunch.com/gmod/function), t: [table](https://wiki.facepunch.com/gmod/table), fn: [func](https://wiki.facepunch.com/gmod/function), initial_value: [any](https://wiki.facepunch.com/gmod/any)) -> [any](https://wiki.facepunch.com/gmod/any)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | iter | func | The iterator function to use. |   
+| 1 | iter | [func](https://wiki.facepunch.com/gmod/function) | The iterator function to use. |   
 | 2 | t | [table](https://wiki.facepunch.com/gmod/table) | The table to reduce. |   
-| 3 | fn | func | The reducer function. The function is passed the current value, the value, the key, and returns the next value. |   
+| 3 | fn | [func](https://wiki.facepunch.com/gmod/function) | The reducer function. The function is passed the current value, the value, the key, and returns the next value. |   
 | 4 | initial_value | [any](https://wiki.facepunch.com/gmod/any) | The initial value passed to `fn`. |   
 #### Returns  
 | # | Name | Type | Description |   
@@ -1484,7 +1492,7 @@ Scales a number based on invalidlink(ScrH) / 1080
 <summary><h2>melon.ScaleBy</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_scaling.lua#L11)   
-<code>melon.ScaleBy(by: [number](https://wiki.facepunch.com/gmod/number)) -> func([number](https://wiki.facepunch.com/gmod/number)) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
+<code>melon.ScaleBy(by: [number](https://wiki.facepunch.com/gmod/number)) -> [func](https://wiki.facepunch.com/gmod/function)(by: [number](https://wiki.facepunch.com/gmod/number)) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -1494,7 +1502,7 @@ Scales a number based on invalidlink(ScrH) / 1080
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | func | func([number](https://wiki.facepunch.com/gmod/number)) -> [number](https://wiki.facepunch.com/gmod/number) | Function that scales by the given factor |   
+| 1 | func | [func](https://wiki.facepunch.com/gmod/function)(by: [number](https://wiki.facepunch.com/gmod/number)) -> [number](https://wiki.facepunch.com/gmod/number) | Function that scales by the given factor |   
 
 </details>  
 
@@ -1505,17 +1513,17 @@ Creates a function to scale a number by
 <summary><h2>melon.ScaleN</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_scaling.lua#L39)   
-<code>melon.ScaleN(numin: [number](https://wiki.facepunch.com/gmod/number)) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
+<code>melon.ScaleN(numin: [number](https://wiki.facepunch.com/gmod/number)...) -> [number](https://wiki.facepunch.com/gmod/number)...</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | numin | [number](https://wiki.facepunch.com/gmod/number) | Vararg numbers to scale |   
+| 1 | numin | [number](https://wiki.facepunch.com/gmod/number)... | Vararg numbers to scale |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | numout | [number](https://wiki.facepunch.com/gmod/number) | Unpacked scaled numbers |   
+| 1 | numout | [number](https://wiki.facepunch.com/gmod/number)... | Unpacked scaled numbers |   
 
 </details>  
 
@@ -1525,15 +1533,15 @@ Scales multiple numbers
 <details open>  
 <summary><h2>melon.SpecialFont</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L55)   
-<code>melon.SpecialFont(size: [number](https://wiki.facepunch.com/gmod/number), opts: [table](https://wiki.facepunch.com/gmod/table)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L53)   
+<code>melon.SpecialFont(size: [number](https://wiki.facepunch.com/gmod/number), [FontData](https://wiki.facepunch.com/gmod/FontData)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | size | [number](https://wiki.facepunch.com/gmod/number) | Font size |   
-| 2 | opts | [table](https://wiki.facepunch.com/gmod/table) | Options to give the font |   
+| 2 | FontData | [FontData](https://wiki.facepunch.com/gmod/FontData) | Options to give the font |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -1592,13 +1600,13 @@ Gets a subtable of the given table from the range of from to to, think string.su
 <summary><h2>melon.TestGradient</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_gradients.lua#L375)   
-<code>melon.TestGradient() -> gradbuilder</code>  
+<code>melon.TestGradient() -> [melon.GradientBuilderObj](melon.GradientBuilderObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | builder | gradbuilder | The test gradient |   
+| 1 | builder | [melon.GradientBuilderObj](melon.GradientBuilderObj) | The test gradient |   
 
 </details>  
 
@@ -1665,7 +1673,7 @@ Gets the extension of a url, relic of the ancient past, dont use.
 <details open>  
 <summary><h2>melon.UnscaledFont</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L82)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L79)   
 <code>melon.UnscaledFont(size: [number](https://wiki.facepunch.com/gmod/number), font: [string](https://wiki.facepunch.com/gmod/string)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -1688,14 +1696,14 @@ Same as [melon.Font](https://github.com/melonstuff/melonlib/wiki/melon#melonfont
 <summary><h2>melon.XPack</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_table.lua#L182)   
-<code>melon.XPack(success: [bool](https://wiki.facepunch.com/gmod/boolean), args: varargs) -> [number](https://wiki.facepunch.com/gmod/number), [table](https://wiki.facepunch.com/gmod/table)</code>  
+<code>melon.XPack(success: [bool](https://wiki.facepunch.com/gmod/boolean), args: [any](https://wiki.facepunch.com/gmod/any)...) -> [number](https://wiki.facepunch.com/gmod/number), [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | success | [bool](https://wiki.facepunch.com/gmod/boolean) | The success value to forward. |   
-| 2 | args | varargs | The varargs to pack. |   
+| 2 | args | [any](https://wiki.facepunch.com/gmod/any)... | The varargs to pack. |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
@@ -1756,15 +1764,15 @@ Weird experiment thats not really used, dont use.
 <details open>  
 <summary><h2>melon.FontGeneratorObject</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L111)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L108)   
 
 Font Generator Object  
 <hr>
   
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L155) <details open>  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L152) <details open>  
 <summary><h2>melon.FontGeneratorObject:Unscaled</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L155)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L152)   
 <code>melon.FontGeneratorObject:Unscaled(size: [number](https://wiki.facepunch.com/gmod/number), weight: [number](https://wiki.facepunch.com/gmod/number)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -1780,14 +1788,14 @@ Font Generator Object
 
 </details>  
 
-Identical to [melon.FontGeneratorObject.Font](https://github.com/melonstuff/melonlib/wiki/melon.FontGeneratorObject#melonfontgeneratorobjectfont) except unscaled  
+Identical to [melon.FontGeneratorObject:Font](https://github.com/melonstuff/melonlib/wiki/melon.FontGeneratorObject#melonfontgeneratorobjectfont) except unscaled  
 </details>  
 <hr>
   
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L173) <details open>  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L170) <details open>  
 <summary><h2>melon.FontGeneratorObject:Preprocess</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L173)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L170)   
 <code>melon.FontGeneratorObject:Preprocess(size: [number](https://wiki.facepunch.com/gmod/number), font: [string](https://wiki.facepunch.com/gmod/string), weight: [number](https://wiki.facepunch.com/gmod/number)) -> [number](https://wiki.facepunch.com/gmod/number), [number](https://wiki.facepunch.com/gmod/number), [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -1810,10 +1818,10 @@ This is to be used to adjust font sizes globally, or whatever else you need
 </details>  
 <hr>
   
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L141) <details open>  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L138) <details open>  
 <summary><h2>melon.FontGeneratorObject:Font</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L141)   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L138)   
 <code>melon.FontGeneratorObject:Font(size: [number](https://wiki.facepunch.com/gmod/number), weight: [number](https://wiki.facepunch.com/gmod/number)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -1864,7 +1872,7 @@ This makes a mesh and keeps a reference to it, make it once
 | 2 | y | [number](https://wiki.facepunch.com/gmod/number) | Y coordinate to render this gradient at |   
 | 3 | w | [number](https://wiki.facepunch.com/gmod/number) | Width of the gradient |   
 | 4 | h | [number](https://wiki.facepunch.com/gmod/number) | Height of the gradient |   
-| 5 | ign? | [bool](https://wiki.facepunch.com/gmod/boolean) | Ignore the offset of [gradbuilder.LocalTo] |   
+| 5 | ign? | [bool](https://wiki.facepunch.com/gmod/boolean) | Ignore the offset of [melon.GradientBuilderObj:LocalTo] |   
 
 </details>  
 
@@ -1876,13 +1884,13 @@ Renders the gradient to the screen at the given position
 <summary><h2>melon.GradientBuilderObj:Reset</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_gradients.lua#L113)   
-<code>melon.GradientBuilderObj:Reset() -> self</code>  
+<code>melon.GradientBuilderObj:Reset() -> [self](melon.GradientBuilderObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The gradbuilder |   
+| 1 | self | [self](melon.GradientBuilderObj) | The gradbuilder |   
 
 </details>  
 
@@ -1894,7 +1902,7 @@ Resets all steps, if you dont do this and you add steps every frame you will cau
 <summary><h2>melon.GradientBuilderObj:ColorMod</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_gradients.lua#L69)   
-<code>melon.GradientBuilderObj:ColorMod(tl: [Color](https://wiki.facepunch.com/gmod/Color), tr: [Color](https://wiki.facepunch.com/gmod/Color), bl: [Color](https://wiki.facepunch.com/gmod/Color), br: [Color](https://wiki.facepunch.com/gmod/Color)) -> self</code>  
+<code>melon.GradientBuilderObj:ColorMod(tl: [Color](https://wiki.facepunch.com/gmod/Color), tr: [Color](https://wiki.facepunch.com/gmod/Color), bl: [Color](https://wiki.facepunch.com/gmod/Color), br: [Color](https://wiki.facepunch.com/gmod/Color)) -> [self](melon.GradientBuilderObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -1907,7 +1915,7 @@ Resets all steps, if you dont do this and you add steps every frame you will cau
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The gradbuilder |   
+| 1 | self | [self](melon.GradientBuilderObj) | The gradbuilder |   
 
 </details>  
 
@@ -1919,7 +1927,7 @@ Modifies the color of a certain quadrant of the gradient
 <summary><h2>melon.GradientBuilderObj:Alpha</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_gradients.lua#L46)   
-<code>melon.GradientBuilderObj:Alpha(tl: [number](https://wiki.facepunch.com/gmod/number), tr: [number](https://wiki.facepunch.com/gmod/number), bl: [number](https://wiki.facepunch.com/gmod/number), br: [number](https://wiki.facepunch.com/gmod/number)) -> self</code>  
+<code>melon.GradientBuilderObj:Alpha(tl: [number](https://wiki.facepunch.com/gmod/number), tr: [number](https://wiki.facepunch.com/gmod/number), bl: [number](https://wiki.facepunch.com/gmod/number), br: [number](https://wiki.facepunch.com/gmod/number)) -> [self](melon.GradientBuilderObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -1932,7 +1940,7 @@ Modifies the color of a certain quadrant of the gradient
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The gradbuilder |   
+| 1 | self | [self](melon.GradientBuilderObj) | The gradbuilder |   
 
 </details>  
 Determines the alpha of the different quadrants
@@ -1945,7 +1953,7 @@ I'm finding a way to work around this though, potentially with OverrideBlend
 <summary><h2>melon.GradientBuilderObj:LocalTo</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_gradients.lua#L130)   
-<code>melon.GradientBuilderObj:LocalTo(panel: [Panel](https://wiki.facepunch.com/gmod/Panel)) -> self</code>  
+<code>melon.GradientBuilderObj:LocalTo(panel: [Panel](https://wiki.facepunch.com/gmod/Panel)) -> [self](melon.GradientBuilderObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -1955,7 +1963,7 @@ I'm finding a way to work around this though, potentially with OverrideBlend
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The gradbuilder |   
+| 1 | self | [self](melon.GradientBuilderObj) | The gradbuilder |   
 
 </details>  
 Tells the gradient to render at a position local to this panel
@@ -2016,7 +2024,7 @@ Renders the gradient to a material and returns it
 <summary><h2>melon.GradientBuilderObj:Step</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_gradients.lua#L96)   
-<code>melon.GradientBuilderObj:Step(perc: [number](https://wiki.facepunch.com/gmod/number), color: [Color](https://wiki.facepunch.com/gmod/Color)) -> self</code>  
+<code>melon.GradientBuilderObj:Step(perc: [number](https://wiki.facepunch.com/gmod/number), color: [Color](https://wiki.facepunch.com/gmod/Color)) -> [self](melon.GradientBuilderObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -2027,7 +2035,7 @@ Renders the gradient to a material and returns it
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The gradbuilder |   
+| 1 | self | [self](melon.GradientBuilderObj) | The gradbuilder |   
 
 </details>  
 
@@ -2046,7 +2054,7 @@ melon.GradientBuilder()
 <summary><h2>melon.GradientBuilderObj:Vertical</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_gradients.lua#L145)   
-<code>melon.GradientBuilderObj:Vertical(vertical: [bool](https://wiki.facepunch.com/gmod/boolean)) -> self</code>  
+<code>melon.GradientBuilderObj:Vertical(vertical: [bool](https://wiki.facepunch.com/gmod/boolean)) -> [self](melon.GradientBuilderObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -2056,7 +2064,7 @@ melon.GradientBuilder()
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The gradbuilder |   
+| 1 | self | [self](melon.GradientBuilderObj) | The gradbuilder |   
 
 </details>  
 
@@ -2201,6 +2209,20 @@ Gets a value at the given coords
 </details>  
   
 <details open>  
+<summary><h2>melon.MODULEOBJ</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L32)   
+
+Defines a melonlib module  
+#### Accessors  
+All of these values have `Set*`/`Get*` methods for them. They can also be indexed by their name, `object.*`  
+| Name | Type | Comment |   
+| --- | --- | --- |   
+| Name | [string](https://wiki.facepunch.com/gmod/string) | Name of the module |   
+| ID | [string](https://wiki.facepunch.com/gmod/string) | Folder of the module |   
+</details>  
+  
+<details open>  
 <summary><h2>melon.PromiseErrorObj</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_promise.lua#L13) ![internal](./images/internal.png)   
@@ -2220,7 +2242,7 @@ A promise object
 <summary><h2>melon.PromiseObj:Next</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_promise.lua#L157)   
-<code>melon.PromiseObj:Next(success: [fn](https://wiki.facepunch.com/gmod/function), failure: [fn](https://wiki.facepunch.com/gmod/function)) -> self</code>  
+<code>melon.PromiseObj:Next(success: [fn](https://wiki.facepunch.com/gmod/function), failure: [fn](https://wiki.facepunch.com/gmod/function)) -> [self](melon.PromiseObj)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -2231,7 +2253,7 @@ A promise object
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self | The PromiseObj |   
+| 1 | self | [self](melon.PromiseObj) | The PromiseObj |   
 
 </details>  
 
@@ -2261,7 +2283,7 @@ Simple way to pass around a mutable string builder
 <summary><h2>melon.STREAM:WriteLn</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_stream.lua#L56)   
-<code>melon.STREAM:WriteLn(data: [string](https://wiki.facepunch.com/gmod/string)) -> self</code>  
+<code>melon.STREAM:WriteLn(data: [string](https://wiki.facepunch.com/gmod/string)) -> [self](melon.STREAM)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -2271,7 +2293,7 @@ Simple way to pass around a mutable string builder
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self |  |   
+| 1 | self | [self](melon.STREAM) |  |   
 
 </details>  
 
@@ -2283,7 +2305,7 @@ Appends a string to the end of the buffer, identical to [melon.STREAM:Write](htt
 <summary><h2>melon.STREAM:Write</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_stream.lua#L28)   
-<code>melon.STREAM:Write(data: [string](https://wiki.facepunch.com/gmod/string)) -> self</code>  
+<code>melon.STREAM:Write(data: [string](https://wiki.facepunch.com/gmod/string)) -> [self](melon.STREAM)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -2293,7 +2315,7 @@ Appends a string to the end of the buffer, identical to [melon.STREAM:Write](htt
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self |  |   
+| 1 | self | [self](melon.STREAM) |  |   
 
 </details>  
 Appends a string to the end of the buffer, uses the concatenation operator so if youre using this
@@ -2305,7 +2327,7 @@ for tables/objects remember to override this!
 <summary><h2>melon.STREAM:Append</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_stream.lua#L83)   
-<code>melon.STREAM:Append(stream: [melon.STREAM](melon.STREAM)) -> self</code>  
+<code>melon.STREAM:Append(stream: [melon.STREAM](melon.STREAM)) -> [self](melon.STREAM)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -2315,7 +2337,7 @@ for tables/objects remember to override this!
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self |  |   
+| 1 | self | [self](melon.STREAM) |  |   
 
 </details>  
 
@@ -2345,18 +2367,18 @@ Gets the written string and resets the stream,
 <summary><h2>melon.STREAM:WriteFmt</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_stream.lua#L43)   
-<code>melon.STREAM:WriteFmt(fmt: [string](https://wiki.facepunch.com/gmod/string), [any](https://wiki.facepunch.com/gmod/any)) -> self</code>  
+<code>melon.STREAM:WriteFmt(fmt: [string](https://wiki.facepunch.com/gmod/string), [any](https://wiki.facepunch.com/gmod/any)...) -> [self](melon.STREAM)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | fmt | [string](https://wiki.facepunch.com/gmod/string) | String format to use, see [melon.string] for a reference |   
-| 2 | any | [any](https://wiki.facepunch.com/gmod/any) | Any values to be passed to the formatter |   
+| 2 | any | [any](https://wiki.facepunch.com/gmod/any)... | Any values to be passed to the formatter |   
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | self | self |  |   
+| 1 | self | [self](melon.STREAM) |  |   
 
 </details>  
 
@@ -2364,9 +2386,46 @@ Appends a [melon.string.Format](https://github.com/melonstuff/melonlib/wiki/melo
 </details>  
 </details>  
   
+<details open>  
+<summary><h2>melon.URL</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_url_parse.lua#L10)   
+
+A URL represented by its component parts  
+#### Accessors  
+All of these values have `Set*`/`Get*` methods for them. They can also be indexed by their name, `object.*`  
+| Name | Type | Comment |   
+| --- | --- | --- |   
+| name | [type](https://wiki.facepunch.com/gmod/TYPE) | Description |   
+</details>  
+  
 # DataClasses  
 > [!NOTE]  
 > DataClasses act as regular classes, except that they are virtual constructs used only one place, usually passing to or from functions.  
+<details open>  
+<summary><h2>melon.ADVISEINFO</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_advise.lua#L31)   
+Information for advisories
+All values are optional, (see [melon.AdviseX](https://github.com/melonstuff/melonlib/wiki/melon#melonadvisex))  
+| Name | Type | Comment |   
+| --- | --- | --- |   
+| time | [number](https://wiki.facepunch.com/gmod/number) | Time to start at, `CurTime` |   
+| text | [string](https://wiki.facepunch.com/gmod/string) | Text to display |   
+| length | [number](https://wiki.facepunch.com/gmod/number) | Time in seconds to run |   
+| dist | [number](https://wiki.facepunch.com/gmod/number) | How far to move total |   
+| pos | [table](https://wiki.facepunch.com/gmod/table)<[number](https://wiki.facepunch.com/gmod/number)> | Table `(x, y)` to unpack into the position |   
+| x | [number](https://wiki.facepunch.com/gmod/number) | X coordinate to display at |   
+| y | [number](https://wiki.facepunch.com/gmod/number) | Y coordinate to display at |   
+| xmul | [number](https://wiki.facepunch.com/gmod/number) | How far to move horizontally every frame |   
+| ymul | [number](https://wiki.facepunch.com/gmod/number) | How far to move vertically every frame |   
+| sinmul | [number](https://wiki.facepunch.com/gmod/number) | How strong should a sine wave for movement be |   
+| xsin | [number](https://wiki.facepunch.com/gmod/number) | How strong should the sine wave be horizontally |   
+| ysin | [number](https://wiki.facepunch.com/gmod/number) | How strong should the sine wave be vertically |   
+| font | [string](https://wiki.facepunch.com/gmod/string) | Font name of the text |   
+| color | [Color](https://wiki.facepunch.com/gmod/Color) | Color of the text |   
+</details>  
+  
 <details open>  
 <summary><h2>melon.LOGINFO</h2></summary>
    
@@ -2396,6 +2455,23 @@ Log types
 | LOG_ERROR | Error, red text or an actual error on the client |   
 | LOG_WARNING | A warning |   
 | LOG_MESSAGE | A verbose message |   
+</details>  
+  
+# Console Commands  
+<details>  
+<summary><h2>cleer</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sv_clearcmd.lua#L9)   
+
+"Clears" the console by spamming it with a bunch of empty space  
+</details>  
+  
+<details>  
+<summary><h2>melon_reload_fonts</h2></summary>
+   
+[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_fonts.lua#L182) ![internal](./images/internal.png)   
+
+Resets all fonts forcefully  
 </details>  
   
 # Hooks  

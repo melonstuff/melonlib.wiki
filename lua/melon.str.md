@@ -10,7 +10,7 @@ Contains string analysis functions
 <summary><h2>melon.str.Chars</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_str.lua#L21)   
-<code>melon.str.Chars([string](https://wiki.facepunch.com/gmod/string)) -> char, [number](https://wiki.facepunch.com/gmod/number)</code>  
+<code>melon.str.Chars([string](https://wiki.facepunch.com/gmod/string)) -> [char](https://wiki.facepunch.com/gmod/string), [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -20,7 +20,7 @@ Contains string analysis functions
 #### Returns  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | char | char | The current character |   
+| 1 | char | [char](https://wiki.facepunch.com/gmod/string) | The current character |   
 | 2 | number | [number](https://wiki.facepunch.com/gmod/number) | The current index |   
 
 </details>  

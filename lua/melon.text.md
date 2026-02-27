@@ -10,13 +10,13 @@ Misc text handling functions
 <summary><h2>melon.text.AddDelimiter</h2></summary>
    
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_text.lua#L21)   
-<code>melon.text.AddDelimiter(delimiter: char)</code>  
+<code>melon.text.AddDelimiter(delimiter: [char](https://wiki.facepunch.com/gmod/string))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
-| 1 | delimiter | char | Character to count as a delimiter |   
+| 1 | delimiter | [char](https://wiki.facepunch.com/gmod/string) | Character to count as a delimiter |   
 
 </details>  
 
