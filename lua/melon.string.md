@@ -1,10 +1,10 @@
 **melon.string**
 <hr>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L19)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L19">![link](./images/link.png)</a>   
 String manipulation library, think a templating engine
 Syntax is simple  
-[melon](https://github.com/melonstuff/melonlib/wiki/melon)  
+<a href="https://github.com/melonstuff/melonlib/wiki/melon">melon</a>  
   
 ```lua  
 melon.string.Format("{1} {2} {3}", "first", "second", "third")
@@ -18,7 +18,7 @@ melon.string.Format("the following is escaped: {!uppercase($1)}")
 <details>  
 <summary><h2>melon.string.filters</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L27)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L27">![link](./images/link.png)</a>   
 
 List of all string filters  
 </details>  
@@ -27,7 +27,7 @@ List of all string filters
 <details open>  
 <summary><h2>melon.string.CallFil</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L78) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L78">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.string.CallFil()</code>  
   
 </details>  
@@ -35,7 +35,7 @@ List of all string filters
 <details open>  
 <summary><h2>melon.string.Format</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L98)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L98">![link](./images/link.png)</a>   
 <code>melon.string.Format(fmt: [string](https://wiki.facepunch.com/gmod/string), args: [any](https://wiki.facepunch.com/gmod/any)...) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -57,7 +57,7 @@ Formats a string using the melonlib formatter
 <details open>  
 <summary><h2>melon.string.ParseArgs</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L123) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L123">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.string.ParseArgs()</code>  
   
 </details>  
@@ -65,7 +65,7 @@ Formats a string using the melonlib formatter
 <details open>  
 <summary><h2>melon.string.Qualify</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L33) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L33">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.string.Qualify()</code>  
   
 </details>  
@@ -73,7 +73,7 @@ Formats a string using the melonlib formatter
 <details open>  
 <summary><h2>melon.string.QualifyFil</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L55) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L55">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.string.QualifyFil()</code>  
 
 Extremely unsafe for user input  
@@ -82,7 +82,7 @@ Extremely unsafe for user input
 <details open>  
 <summary><h2>melon.string.print</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L149)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L149">![link](./images/link.png)</a>   
 <code>melon.string.print(fmt: [string](https://wiki.facepunch.com/gmod/string), args: [any](https://wiki.facepunch.com/gmod/any)...)</code>  
 <details><summary>Argument and Return information</summary>
   

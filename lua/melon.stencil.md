@@ -1,10 +1,10 @@
 **melon.stencil**
 <hr>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_stencil.lua#L23)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_stencil.lua#L23">![link](./images/link.png)</a>   
 
 Stencil helpers  
-[melon](https://github.com/melonstuff/melonlib/wiki/melon)  
+<a href="https://github.com/melonstuff/melonlib/wiki/melon">melon</a>  
   
 ```lua  
 melon.stencil.Start()
@@ -25,7 +25,7 @@ melon.stencil.End()
 <details open>  
 <summary><h2>melon.stencil.Cut</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_stencil.lua#L59)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_stencil.lua#L59">![link](./images/link.png)</a>   
 <code>melon.stencil.Cut()</code>  
 
 Tells the stencil to start cutting  
@@ -34,7 +34,7 @@ Tells the stencil to start cutting
 <details open>  
 <summary><h2>melon.stencil.Deny</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_stencil.lua#L72)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_stencil.lua#L72">![link](./images/link.png)</a>   
 <code>melon.stencil.Deny()</code>  
 
 Tells the stencil to start cutting but flip it, deny everything thats drawn!  
@@ -43,7 +43,7 @@ Tells the stencil to start cutting but flip it, deny everything thats drawn!
 <details open>  
 <summary><h2>melon.stencil.End</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_stencil.lua#L85)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_stencil.lua#L85">![link](./images/link.png)</a>   
 <code>melon.stencil.End()</code>  
 
 Ends the cutout  
@@ -52,7 +52,7 @@ Ends the cutout
 <details open>  
 <summary><h2>melon.stencil.Start</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_stencil.lua#L31)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_stencil.lua#L31">![link](./images/link.png)</a>   
 <code>melon.stencil.Start()</code>  
 
 Starts the cutout  

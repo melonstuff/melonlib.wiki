@@ -1,15 +1,15 @@
 **melon.char**
 <hr>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L9)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L9">![link](./images/link.png)</a>   
 
 Contains useful functions for matching characters against sets of characters efficiently  
-[melon](https://github.com/melonstuff/melonlib/wiki/melon)  
+<a href="https://github.com/melonstuff/melonlib/wiki/melon">melon</a>  
 # Functions  
 <details open>  
 <summary><h2>melon.char.IsAlpha</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L108)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L108">![link](./images/link.png)</a>   
 <code>melon.char.IsAlpha([char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -30,7 +30,7 @@ Is the given character an Alphabetic character
 <details open>  
 <summary><h2>melon.char.IsAlphaNumeric</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L131)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L131">![link](./images/link.png)</a>   
 <code>melon.char.IsAlphaNumeric([char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -51,7 +51,7 @@ Is the given character an AlphaNumeric character
 <details open>  
 <summary><h2>melon.char.IsHex</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L172)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L172">![link](./images/link.png)</a>   
 <code>melon.char.IsHex([char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -72,7 +72,7 @@ Is the given character a hexadecimal character, (0-9, a-f, A-F)
 <details open>  
 <summary><h2>melon.char.IsKeyboardSymbol</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L144)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L144">![link](./images/link.png)</a>   
 <code>melon.char.IsKeyboardSymbol([char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -93,7 +93,7 @@ Is the given character a "keyboard symbol", aka any character enterable through 
 <details open>  
 <summary><h2>melon.char.IsLower</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L98)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L98">![link](./images/link.png)</a>   
 <code>melon.char.IsLower([char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -114,7 +114,7 @@ Is the given character an Alphabetical Lower-Case
 <details open>  
 <summary><h2>melon.char.IsNum</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L121)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L121">![link](./images/link.png)</a>   
 <code>melon.char.IsNum([char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -135,7 +135,7 @@ Is the given character a Numeric character
 <details open>  
 <summary><h2>melon.char.IsUpper</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L88)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L88">![link](./images/link.png)</a>   
 <code>melon.char.IsUpper([char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -156,7 +156,7 @@ Is the given character an Alphabetical Upper-Case
 <details open>  
 <summary><h2>melon.char.IsWhitespace</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L160)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L160">![link](./images/link.png)</a>   
 <code>melon.char.IsWhitespace([char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -177,7 +177,7 @@ Is the given character a whitespace character
 <details open>  
 <summary><h2>melon.char.Range</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L39)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L39">![link](./images/link.png)</a>   
 <code>melon.char.Range(from: [char](https://wiki.facepunch.com/gmod/string), to: [char](https://wiki.facepunch.com/gmod/string)) -> [fn](https://wiki.facepunch.com/gmod/function)(from: [char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -199,7 +199,7 @@ Creates a new function that checks if the given char is within the two given cod
 <details open>  
 <summary><h2>melon.char.Ranges</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L60)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L60">![link](./images/link.png)</a>   
 <code>melon.char.Ranges(ranges: [table](https://wiki.facepunch.com/gmod/table)<[fn](https://wiki.facepunch.com/gmod/function)(ranges: [char](https://wiki.facepunch.com/gmod/string))>, intersects?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> [fn](https://wiki.facepunch.com/gmod/function)(ranges: [char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -221,7 +221,7 @@ If intersects is true, checks if its in all ranges
 <details open>  
 <summary><h2>melon.char.Set</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L19)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_char.lua#L19">![link](./images/link.png)</a>   
 <code>melon.char.Set(chars: [char](https://wiki.facepunch.com/gmod/string)...) -> [fn](https://wiki.facepunch.com/gmod/function)(chars: [char](https://wiki.facepunch.com/gmod/string)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   

@@ -1,15 +1,15 @@
 **melon.sql**
 <hr>
    
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L9)   
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L9">![link](./images/link.png)</a>   
 
 Contains everything needed to interact with multiple SQL drivers  
-[melon](https://github.com/melonstuff/melonlib/wiki/melon)  
+<a href="https://github.com/melonstuff/melonlib/wiki/melon">melon</a>  
 # Members  
 <details>  
 <summary><h2>melon.sql.Adapters</h2></summary>
    
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_adapters.lua#L11)   
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_adapters.lua#L11">![link](./images/link.png)</a>   
 
 A table of all created sql adapters  
 </details>  
@@ -18,7 +18,7 @@ A table of all created sql adapters
 <details open>  
 <summary><h2>melon.sql.NewConnection</h2></summary>
    
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L18)   
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L18">![link](./images/link.png)</a>   
 <code>melon.sql.NewConnection() -> [melon.sql.Connection](melon.sql.Connection)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -35,7 +35,7 @@ Creates a new connection object
 <details open>  
 <summary><h2>melon.sql.QueryParse</h2></summary>
    
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_parsers.lua#L15)   
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_parsers.lua#L15">![link](./images/link.png)</a>   
 <code>melon.sql.QueryParse(query: [string](https://wiki.facepunch.com/gmod/string), escape: [func](https://wiki.facepunch.com/gmod/function), values: [table](https://wiki.facepunch.com/gmod/table)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -59,7 +59,7 @@ Takes an input query with the placeholder `??` or `?<number>?`, eg. `SELECT * FR
 <details open>  
 <summary><h2>melon.sql.Connection</h2></summary>
    
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L36)   
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L36">![link](./images/link.png)</a>   
 
 The central SQL connection that handles I/O  
 #### Accessors  
@@ -75,10 +75,10 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
 | Port | [string](https://wiki.facepunch.com/gmod/string) | The port of this connection, if applicable |   
 <hr>
   
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L124) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L124">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.sql.Connection:QueryNoResult</h2></summary>
    
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L124)   
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L124">![link](./images/link.png)</a>   
 <code>melon.sql.Connection:QueryNoResult(adapters: [table](https://wiki.facepunch.com/gmod/table), ...values: [any](https://wiki.facepunch.com/gmod/any)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -98,10 +98,10 @@ Sends a query to the connection
 </details>  
 <hr>
   
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L82) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L82">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.sql.Connection:Query</h2></summary>
    
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L82)   
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L82">![link](./images/link.png)</a>   
 <code>melon.sql.Connection:Query(done: [func](https://wiki.facepunch.com/gmod/function), adapters: [table](https://wiki.facepunch.com/gmod/table), ...values: [any](https://wiki.facepunch.com/gmod/any)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -122,10 +122,10 @@ Sends a query to the connection and calls done with whatever the query returned
 </details>  
 <hr>
   
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L57) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L57">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.sql.Connection:Connect</h2></summary>
    
-[![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L57)   
+<a href="https://wiki.facepunch.com/gmod/States">![server](./images/server.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L57">![link](./images/link.png)</a>   
 <code>melon.sql.Connection:Connect()</code>  
 
 Attempts to connect to the sql server, if applicable  

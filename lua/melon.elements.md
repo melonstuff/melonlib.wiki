@@ -1,23 +1,23 @@
 **melon.elements**
 <hr>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L10)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L10">![link](./images/link.png)</a>   
 
 Contains all PANEL objects added by the library  
-[melon](https://github.com/melonstuff/melonlib/wiki/melon)  
+<a href="https://github.com/melonstuff/melonlib/wiki/melon">melon</a>  
 # Classes  
 <details open>  
 <summary><h2>melon.elements.Button</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L11)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L11">![link](./images/link.png)</a>   
 
 Generic unstyled button  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L80) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L80">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Button:Click</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L80)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L80">![link](./images/link.png)</a>   
 <code>melon.elements.Button:Click(enum: [MOUSE_](https://wiki.facepunch.com/gmod/MOUSE), double?: [bool](https://wiki.facepunch.com/gmod/boolean))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -33,10 +33,10 @@ Called on any click, dont override this unless you have to
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L113) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L113">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Button:RightClick</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L113)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L113">![link](./images/link.png)</a>   
 <code>melon.elements.Button:RightClick(double?: [bool](https://wiki.facepunch.com/gmod/boolean))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -51,10 +51,10 @@ Called on right click, override this.
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L102) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L102">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Button:LeftClick</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L102)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L102">![link](./images/link.png)</a>   
 <code>melon.elements.Button:LeftClick(double?: [bool](https://wiki.facepunch.com/gmod/boolean))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -69,10 +69,10 @@ Called on left click, override this.
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L67) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L67">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Button:CanClick</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L67)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L67">![link](./images/link.png)</a>   
 <code>melon.elements.Button:CanClick(enum: [MOUSE_](https://wiki.facepunch.com/gmod/MOUSE), double?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -92,10 +92,10 @@ Override this to determine whether or not to fire click events
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L125) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L125">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Button:OtherClick</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L125)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_button.lua#L125">![link](./images/link.png)</a>   
 <code>melon.elements.Button:OtherClick(enum: [MOUSE_](https://wiki.facepunch.com/gmod/MOUSE), double?: [bool](https://wiki.facepunch.com/gmod/boolean))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -114,7 +114,7 @@ Called on any click that isnt right or left.
 <details open>  
 <summary><h2>melon.elements.Draggable</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L32)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L32">![link](./images/link.png)</a>   
 
 Draggable Panel object  
   
@@ -147,20 +147,20 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
 | Bounded | [panel](https://wiki.facepunch.com/gmod/Panel) | Panel to limit the draggable area to, you can also pass true for the parent or false to disable |   
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L113) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L113">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Draggable:EndDragging</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L113)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L113">![link](./images/link.png)</a>   
 <code>melon.elements.Draggable:EndDragging()</code>  
 
 Called when the panel stops being dragged, remember to invalidlink(SetCursor)  
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L103) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L103">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Draggable:StartDragging</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L103)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_draggable.lua#L103">![link](./images/link.png)</a>   
 <code>melon.elements.Draggable:StartDragging()</code>  
 
 Called when the panel starts being dragged, remember to invalidlink(SetCursor)  
@@ -170,15 +170,15 @@ Called when the panel starts being dragged, remember to invalidlink(SetCursor)
 <details open>  
 <summary><h2>melon.elements.Mask</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L11)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L11">![link](./images/link.png)</a>   
 
 A basepanel thats children render adheres to a mask  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L63) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L63">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Mask:Mask</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L63)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L63">![link](./images/link.png)</a>   
 <code>melon.elements.Mask:Mask(w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -194,20 +194,20 @@ Called once per frame to determine the mask of the panel, override this
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L47) ![internal](./images/internal.png) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L47">![link](./images/link.png)</a> ![internal](./images/internal.png) <details open>  
 <summary><h2>melon.elements.Mask:PaintMaskRelative</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L47) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L47">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.elements.Mask:PaintMaskRelative()</code>  
 
 Paints the mask texture relative to the given panel  
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L129) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L129">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Mask:DoMask</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L129)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L129">![link](./images/link.png)</a>   
 <code>melon.elements.Mask:DoMask(pnl: [Panel](https://wiki.facepunch.com/gmod/Panel), w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -225,10 +225,10 @@ Remember, call pnl.OldPaint and self:PaintMaskRelative
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L80) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L80">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Mask:MakeMask</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L80)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_mask.lua#L80">![link](./images/link.png)</a>   
 <code>melon.elements.Mask:MakeMask(panel: [panel](https://wiki.facepunch.com/gmod/Panel))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -247,7 +247,7 @@ IMPORTANT, This function overrides Paint and OnChildAdded
 <details open>  
 <summary><h2>melon.elements.Resizable</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L20)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L20">![link](./images/link.png)</a>   
 
 Resizable Panel object  
   
@@ -270,10 +270,10 @@ p:SetMinSize(200, 200)
 ```  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L38) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L38">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Resizable:SetMaxSize</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L38)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L38">![link](./images/link.png)</a>   
 <code>melon.elements.Resizable:SetMaxSize(w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -289,20 +289,20 @@ Sets the maximum size for the panel to be resizable to
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L140) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L140">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Resizable:StartDragging</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L140)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L140">![link](./images/link.png)</a>   
 <code>melon.elements.Resizable:StartDragging()</code>  
 
 Called when the panel starts being resized, remember to invalidlink(SetCursor)  
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L80) ![internal](./images/internal.png) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L80">![link](./images/link.png)</a> ![internal](./images/internal.png) <details open>  
 <summary><h2>melon.elements.Resizable:WithinDragRegion</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L80) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L80">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.elements.Resizable:WithinDragRegion(x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -322,20 +322,20 @@ Check if a coord is within the drag region
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L185) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L185">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Resizable:AnimDone</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L185)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L185">![link](./images/link.png)</a>   
 <code>melon.elements.Resizable:AnimDone()</code>  
 
 Called when the animation is done, if you replace Paint you need to call this by hand  
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L64) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L64">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Resizable:SetDragSize</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L64)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L64">![link](./images/link.png)</a>   
 <code>melon.elements.Resizable:SetDragSize(size: [number](https://wiki.facepunch.com/gmod/number), pad: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -351,10 +351,10 @@ Sets the draggable corner size and padding
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L196) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L196">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Resizable:OnTabChanged</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L196)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L196">![link](./images/link.png)</a>   
 <code>melon.elements.Resizable:OnTabChanged(new: [panel](https://wiki.facepunch.com/gmod/Panel), old: [panel](https://wiki.facepunch.com/gmod/Panel))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -370,20 +370,20 @@ Called when the tab is changed
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L150) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L150">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Resizable:EndDragging</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L150)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L150">![link](./images/link.png)</a>   
 <code>melon.elements.Resizable:EndDragging()</code>  
 
 Called when the panel stops being resized, remember to invalidlink(SetCursor)  
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L51) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L51">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Resizable:SetMinSize</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L51)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_resizeable.lua#L51">![link](./images/link.png)</a>   
 <code>melon.elements.Resizable:SetMinSize(w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -402,7 +402,7 @@ Sets the minimum size for the panel to be resizable to
 <details open>  
 <summary><h2>melon.elements.ScrollBar</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L18)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L18">![link](./images/link.png)</a>   
 
 Scrollbar for ScrollPanels, handles the actual scrolling logic  
 #### Accessors  
@@ -419,10 +419,10 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
 | iPanning | [boolean](https://wiki.facepunch.com/gmod/boolean) | Internal, are we panning |   
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L241) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L241">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.ScrollBar:GetDomain</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L241)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L241">![link](./images/link.png)</a>   
 <code>melon.elements.ScrollBar:GetDomain() -> [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -437,20 +437,20 @@ Returns the "Domain", the actual scrollable area of the canvas, so (canvas_size 
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L223) ![internal](./images/internal.png) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L223">![link](./images/link.png)</a> ![internal](./images/internal.png) <details open>  
 <summary><h2>melon.elements.ScrollBar:Grab</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L223) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L223">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.elements.ScrollBar:Grab()</code>  
 
 Initiates grip grabbing  
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L192) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L192">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.ScrollBar:ScrollTo</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L192)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L192">![link](./images/link.png)</a>   
 <code>melon.elements.ScrollBar:ScrollTo(pos: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -465,10 +465,10 @@ Scrolls to the given coordinate, if horizontal than X, if vertical than Y
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L207) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L207">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.ScrollBar:ScrollToChild</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L207)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L207">![link](./images/link.png)</a>   
 <code>melon.elements.ScrollBar:ScrollToChild(pnl: [Panel](https://wiki.facepunch.com/gmod/Panel))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -483,10 +483,10 @@ Scrolls to a child panel, if the panel isnt a child then silently fails
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L175) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L175">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.ScrollBar:AddScroll</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L175)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollbar.lua#L175">![link](./images/link.png)</a>   
 <code>melon.elements.ScrollBar:AddScroll(delta: [number](https://wiki.facepunch.com/gmod/number), pixels?: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -505,7 +505,7 @@ Scrolls the scrollbar however much is specified
 <details open>  
 <summary><h2>melon.elements.ScrollPanel</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollpanel.lua#L20)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollpanel.lua#L20">![link](./images/link.png)</a>   
 
 A general purpose unstyled scrollpanel rewrite containing over-content scrollbars, smooth scrolling and canvas based scrolling.  
 #### Accessors  
@@ -522,10 +522,10 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
 | HorizontalScrollEnabled | [boolean](https://wiki.facepunch.com/gmod/boolean) | Should we allow horizontal scrolling |   
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollpanel.lua#L116) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollpanel.lua#L116">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.ScrollPanel:Pan</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollpanel.lua#L116)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/scroller/cl_scrollpanel.lua#L116">![link](./images/link.png)</a>   
 <code>melon.elements.ScrollPanel:Pan()</code>  
 Start panning, should only be called while MOUSE_MIDDLE is down
 Automatically abides by the PanningEnabled accessor  
@@ -535,7 +535,7 @@ Automatically abides by the PanningEnabled accessor
 <details open>  
 <summary><h2>melon.elements.Tabs</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L15)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L15">![link](./images/link.png)</a>   
 
 Handles multiple tabs, think DPropertySheet without the visuals and builtin handling  
 #### Accessors  
@@ -547,10 +547,10 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
 | InitialTab | [any](https://wiki.facepunch.com/gmod/any) | First tab keyname |   
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L79) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L79">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Tabs:SetTab</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L79)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L79">![link](./images/link.png)</a>   
 <code>melon.elements.Tabs:SetTab(name: [string](https://wiki.facepunch.com/gmod/string))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -565,10 +565,10 @@ Sets the current tab to the given tab, animates!
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L127) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L127">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Tabs:SetTabPending</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L127)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L127">![link](./images/link.png)</a>   
 <code>melon.elements.Tabs:SetTabPending(name: [string](https://wiki.facepunch.com/gmod/string))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -583,20 +583,20 @@ Sets the current tab to the given tab on the next tick
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L161) ![internal](./images/internal.png) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L161">![link](./images/link.png)</a> ![internal](./images/internal.png) <details open>  
 <summary><h2>melon.elements.Tabs:Paint</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L161) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L161">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.elements.Tabs:Paint()</code>  
 
 Handles applying animation progress, read the source before replacing the Paint of this, Paint the parent instead  
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L62) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L62">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Tabs:AddFutureTab</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L62)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L62">![link](./images/link.png)</a>   
 <code>melon.elements.Tabs:AddFutureTab(name: [any](https://wiki.facepunch.com/gmod/any), [fn](https://wiki.facepunch.com/gmod/function)(name: [self](melon.elements.Tabs)) -> [Panel](https://wiki.facepunch.com/gmod/Panel))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -612,20 +612,20 @@ Adds a tab that will be generated when the tab gets switched to
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L138) ![internal](./images/internal.png) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L138">![link](./images/link.png)</a> ![internal](./images/internal.png) <details open>  
 <summary><h2>melon.elements.Tabs:Think</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L138) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L138">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.elements.Tabs:Think()</code>  
 
 Handles animation progress stuff, dont touch, if you do touch replace it  
 </details>  
 <hr>
   
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L38) <details open>  
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L38">![link](./images/link.png)</a> <details open>  
 <summary><h2>melon.elements.Tabs:AddTab</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L38)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L38">![link](./images/link.png)</a>   
 <code>melon.elements.Tabs:AddTab(name: [any](https://wiki.facepunch.com/gmod/any), panel: [Panel](https://wiki.facepunch.com/gmod/Panel)) -> [Panel](https://wiki.facepunch.com/gmod/Panel)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -649,7 +649,7 @@ Adds the given panel as a tab with the name given to the handler
 <details open>  
 <summary><h2>Melon:RichText</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_richtext.lua#L18)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_richtext.lua#L18">![link](./images/link.png)</a>   
 
 A RichText renderer and layout system  
 > [!NOTE]  
@@ -669,7 +669,7 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
 <details open>  
 <summary><h2>Melon:TextEntry</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_text_entry.lua#L12)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_text_entry.lua#L12">![link](./images/link.png)</a>   
 
 Wrapper Panel to allow use of raw TextEntry's without painful manual  
 > [!NOTE]  

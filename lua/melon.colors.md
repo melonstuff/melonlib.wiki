@@ -1,15 +1,15 @@
 **melon.colors**
 <hr>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L10)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L10">![link](./images/link.png)</a>   
 
 Handles color modification and other things  
-[melon](https://github.com/melonstuff/melonlib/wiki/melon)  
+<a href="https://github.com/melonstuff/melonlib/wiki/melon">melon</a>  
 # Functions  
 <details open>  
 <summary><h2>melon.colors.Alpha</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L175)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L175">![link](./images/link.png)</a>   
 <code>melon.colors.Alpha(color: [Color](https://wiki.facepunch.com/gmod/Color), alpha: [number](https://wiki.facepunch.com/gmod/number)) -> [Color](https://wiki.facepunch.com/gmod/Color)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -31,7 +31,7 @@ Creates a quick copy of the given color with the alpha given
 <details open>  
 <summary><h2>melon.colors.Copy</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L20)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L20">![link](./images/link.png)</a>   
 <code>melon.colors.Copy(original: [Color](https://wiki.facepunch.com/gmod/Color)) -> [Color](https://wiki.facepunch.com/gmod/Color)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -52,7 +52,7 @@ Returns a new invalidlink(Color) thats a copy of the original given
 <details open>  
 <summary><h2>melon.colors.CopyShallow</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L38)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L38">![link](./images/link.png)</a>   
 <code>melon.colors.CopyShallow(original: [Color](https://wiki.facepunch.com/gmod/Color)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -67,13 +67,13 @@ Returns a new invalidlink(Color) thats a copy of the original given
 
 </details>  
 Returns a new table thats a copy of the original given,
-same as [melon.colors.Copy](https://github.com/melonstuff/melonlib/wiki/melon.colors#meloncolorscopy) but without the metatable  
+same as <a href="https://github.com/melonstuff/melonlib/wiki/melon.colors#meloncolorscopy">melon.colors.Copy</a> but without the metatable  
 </details>  
   
 <details open>  
 <summary><h2>melon.colors.FC</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L212)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L212">![link](./images/link.png)</a>   
 > [!NOTE]  
 > This is an alias of [melon.colors.FastColor](https://github.com/melonstuff/melonlib/wiki/melon.colors#meloncolorsfastcolor)   
 </details>  
@@ -81,7 +81,7 @@ same as [melon.colors.Copy](https://github.com/melonstuff/melonlib/wiki/melon.co
 <details open>  
 <summary><h2>melon.colors.FastColor</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L195)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L195">![link](./images/link.png)</a>   
 <code>melon.colors.FastColor(r: [number](https://wiki.facepunch.com/gmod/number), g: [number](https://wiki.facepunch.com/gmod/number), b: [number](https://wiki.facepunch.com/gmod/number), a: [number](https://wiki.facepunch.com/gmod/number)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -105,7 +105,7 @@ Creates a color without the color metatable
 <details open>  
 <summary><h2>melon.colors.FromHex</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L117)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L117">![link](./images/link.png)</a>   
 <code>melon.colors.FromHex(hex: [string](https://wiki.facepunch.com/gmod/string)) -> [Color](https://wiki.facepunch.com/gmod/Color)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -126,7 +126,7 @@ Converts a hex color of 3, 4, 6 or 8 characters into a invalidlink(Color) object
 <details open>  
 <summary><h2>melon.colors.Is</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L254)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L254">![link](./images/link.png)</a>   
 > [!NOTE]  
 > This is an alias of [melon.colors.IsColor](https://github.com/melonstuff/melonlib/wiki/melon.colors#meloncolorsiscolor)   
 </details>  
@@ -134,7 +134,7 @@ Converts a hex color of 3, 4, 6 or 8 characters into a invalidlink(Color) object
 <details open>  
 <summary><h2>melon.colors.IsColor</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L240)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L240">![link](./images/link.png)</a>   
 <code>melon.colors.IsColor([any](https://wiki.facepunch.com/gmod/any)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -155,7 +155,7 @@ Checks if the given object qualifies as an engine-readable color
 <details open>  
 <summary><h2>melon.colors.IsLight</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L91)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L91">![link](./images/link.png)</a>   
 <code>melon.colors.IsLight(col: [Color](https://wiki.facepunch.com/gmod/Color)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -176,7 +176,7 @@ Get if a color is dark or light, primarily for dynamic text colors
 <details open>  
 <summary><h2>melon.colors.Lerp</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L57)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L57">![link](./images/link.png)</a>   
 <code>melon.colors.Lerp(amt: [number](https://wiki.facepunch.com/gmod/number), from: [Color](https://wiki.facepunch.com/gmod/Color), to: [Color](https://wiki.facepunch.com/gmod/Color)) -> [Color](https://wiki.facepunch.com/gmod/Color)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -199,7 +199,7 @@ Returns a new invalidlink(Color) thats interpolated by from/to
 <details open>  
 <summary><h2>melon.colors.LerpMod</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L75)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L75">![link](./images/link.png)</a>   
 <code>melon.colors.LerpMod(amt: [number](https://wiki.facepunch.com/gmod/number), mod: [Color](https://wiki.facepunch.com/gmod/Color), to: [Color](https://wiki.facepunch.com/gmod/Color))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -218,7 +218,7 @@ Modifies the given color for optimization reasons, be careful.
 <details open>  
 <summary><h2>melon.colors.Lighten</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L223)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L223">![link](./images/link.png)</a>   
 <code>melon.colors.Lighten(color: [Color](https://wiki.facepunch.com/gmod/Color), amt: [number](https://wiki.facepunch.com/gmod/number)) -> [Color](https://wiki.facepunch.com/gmod/Color)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -240,7 +240,7 @@ Lightens a color linearly and returns a new color
 <details open>  
 <summary><h2>melon.colors.Rainbow</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L104)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L104">![link](./images/link.png)</a>   
 <code>melon.colors.Rainbow(mul: [number](https://wiki.facepunch.com/gmod/number), offset: [number](https://wiki.facepunch.com/gmod/number)) -> [Color](https://wiki.facepunch.com/gmod/Color)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -262,7 +262,7 @@ Generates a consistent rainbow color
 <details open>  
 <summary><h2>melon.colors.ToHex</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L147)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L147">![link](./images/link.png)</a>   
 <code>melon.colors.ToHex(color: [Color](https://wiki.facepunch.com/gmod/Color)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
   

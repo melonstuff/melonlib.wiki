@@ -1,15 +1,15 @@
 **melon.tool**
 <hr>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L9)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L9">![link](./images/link.png)</a>   
 
 Handles runtime (non-file) STool creation  
-[melon](https://github.com/melonstuff/melonlib/wiki/melon)  
+<a href="https://github.com/melonstuff/melonlib/wiki/melon">melon</a>  
 # Functions  
 <details open>  
 <summary><h2>melon.tool.LoadToolObj</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L20) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L20">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.tool.LoadToolObj()</code>  
   
 </details>  
@@ -17,7 +17,7 @@ Handles runtime (non-file) STool creation
 <details open>  
 <summary><h2>melon.tool.New</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L48)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L48">![link](./images/link.png)</a>   
 <code>melon.tool.New(class: [string](https://wiki.facepunch.com/gmod/string), t: [table](https://wiki.facepunch.com/gmod/table)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -39,7 +39,7 @@ Defines a new hotloaded tool
 <details open>  
 <summary><h2>melon.tool.OnReload</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L103) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L103">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.tool.OnReload()</code>  
   
 </details>  
@@ -47,7 +47,7 @@ Defines a new hotloaded tool
 <details open>  
 <summary><h2>melon.tool.Register</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L85) ![internal](./images/internal.png)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L85">![link](./images/link.png)</a> ![internal](./images/internal.png)   
 <code>melon.tool.Register()</code>  
 
 Internally registers a TOOL  

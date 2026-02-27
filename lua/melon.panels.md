@@ -1,15 +1,15 @@
 **melon.panels**
 <hr>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_vgui.lua#L10)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_vgui.lua#L10">![link](./images/link.png)</a>   
 
 Misc panel helpers  
-[melon](https://github.com/melonstuff/melonlib/wiki/melon)  
+<a href="https://github.com/melonstuff/melonlib/wiki/melon">melon</a>  
 # Functions  
 <details open>  
 <summary><h2>melon.panels.DebugLine</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_vgui.lua#L67)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_vgui.lua#L67">![link](./images/link.png)</a>   
 <code>melon.panels.DebugLine(x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), p?: [Panel](https://wiki.facepunch.com/gmod/Panel), id?: [string](https://wiki.facepunch.com/gmod/string))</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -29,7 +29,7 @@ Creates a line rendered on screen until the next melon.Debug call
 <details open>  
 <summary><h2>melon.panels.DebugPaint</h2></summary>
    
-[![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_vgui.lua#L22)   
+<a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_vgui.lua#L22">![link](./images/link.png)</a>   
 <code>melon.panels.DebugPaint([Panel](https://wiki.facepunch.com/gmod/Panel), w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   

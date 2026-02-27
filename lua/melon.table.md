@@ -1,15 +1,15 @@
 **melon.table**
 <hr>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L9)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L9">![link](./images/link.png)</a>   
 
 Contains table helpers  
-[melon](https://github.com/melonstuff/melonlib/wiki/melon)  
+<a href="https://github.com/melonstuff/melonlib/wiki/melon">melon</a>  
 # Functions  
 <details open>  
 <summary><h2>melon.table.Insert</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L47)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L47">![link](./images/link.png)</a>   
 <code>melon.table.Insert([table](https://wiki.facepunch.com/gmod/table), [any](https://wiki.facepunch.com/gmod/any), [number](https://wiki.facepunch.com/gmod/number)?) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -32,7 +32,7 @@ Identical to `table.insert()`, except the index value is last so it can be omitt
 <details open>  
 <summary><h2>melon.table.Pop</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L31)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L31">![link](./images/link.png)</a>   
 <code>melon.table.Pop([table](https://wiki.facepunch.com/gmod/table)) -> [any](https://wiki.facepunch.com/gmod/any)?</code>  
 <details><summary>Argument and Return information</summary>
   
@@ -53,7 +53,7 @@ Removes the last element from the table
 <details open>  
 <summary><h2>melon.table.Top</h2></summary>
    
-[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L19)   
+<a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L19">![link](./images/link.png)</a>   
 <code>melon.table.Top([table](https://wiki.facepunch.com/gmod/table)) -> [any](https://wiki.facepunch.com/gmod/any)?</code>  
 <details><summary>Argument and Return information</summary>
   
