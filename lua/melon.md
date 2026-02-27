@@ -1,10 +1,10 @@
 **melon**
 <hr>
    
-> [!IMPORTANT]  
-> This module is undocumented, realm information might not be accurate.  
-  
-[melon.thirdparty](https://github.com/melonstuff/melonlib/wiki/melon.thirdparty) - [melon.noise](https://github.com/melonstuff/melonlib/wiki/melon.noise) - [melon.PanelDevSuite](https://github.com/melonstuff/melonlib/wiki/melon.PanelDevSuite) - [melon.masks](https://github.com/melonstuff/melonlib/wiki/melon.masks) - [melon.http](https://github.com/melonstuff/melonlib/wiki/melon.http) - [melon.net](https://github.com/melonstuff/melonlib/wiki/melon.net) - [melon.tool](https://github.com/melonstuff/melonlib/wiki/melon.tool) - [melon.panels](https://github.com/melonstuff/melonlib/wiki/melon.panels) - [melon.colors](https://github.com/melonstuff/melonlib/wiki/melon.colors) - [melon.text](https://github.com/melonstuff/melonlib/wiki/melon.text) - [melon.iter](https://github.com/melonstuff/melonlib/wiki/melon.iter) - [melon.math](https://github.com/melonstuff/melonlib/wiki/melon.math) - [melon.table](https://github.com/melonstuff/melonlib/wiki/melon.table) - [melon.lua](https://github.com/melonstuff/melonlib/wiki/melon.lua) - [melon.char](https://github.com/melonstuff/melonlib/wiki/melon.char) - [melon.stencil](https://github.com/melonstuff/melonlib/wiki/melon.stencil) - [melon.str](https://github.com/melonstuff/melonlib/wiki/melon.str) - [melon.sql](https://github.com/melonstuff/melonlib/wiki/melon.sql) - [melon.elements](https://github.com/melonstuff/melonlib/wiki/melon.elements) - [melon.string](https://github.com/melonstuff/melonlib/wiki/melon.string)  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L18)   
+
+Main module table for the library  
+[melon.thirdparty](https://github.com/melonstuff/melonlib/wiki/melon.thirdparty) - [melon.noise](https://github.com/melonstuff/melonlib/wiki/melon.noise) - [melon.PanelDevSuite](https://github.com/melonstuff/melonlib/wiki/melon.PanelDevSuite) - [melon.masks](https://github.com/melonstuff/melonlib/wiki/melon.masks) - [melon.http](https://github.com/melonstuff/melonlib/wiki/melon.http) - [melon.net](https://github.com/melonstuff/melonlib/wiki/melon.net) - [melon.tool](https://github.com/melonstuff/melonlib/wiki/melon.tool) - [melon.panels](https://github.com/melonstuff/melonlib/wiki/melon.panels) - [melon.iter](https://github.com/melonstuff/melonlib/wiki/melon.iter) - [melon.colors](https://github.com/melonstuff/melonlib/wiki/melon.colors) - [melon.math](https://github.com/melonstuff/melonlib/wiki/melon.math) - [melon.text](https://github.com/melonstuff/melonlib/wiki/melon.text) - [melon.table](https://github.com/melonstuff/melonlib/wiki/melon.table) - [melon.lua](https://github.com/melonstuff/melonlib/wiki/melon.lua) - [melon.char](https://github.com/melonstuff/melonlib/wiki/melon.char) - [melon.stencil](https://github.com/melonstuff/melonlib/wiki/melon.stencil) - [melon.str](https://github.com/melonstuff/melonlib/wiki/melon.str) - [melon.sql](https://github.com/melonstuff/melonlib/wiki/melon.sql) - [melon.elements](https://github.com/melonstuff/melonlib/wiki/melon.elements) - [melon.string](https://github.com/melonstuff/melonlib/wiki/melon.string)  
 # Members  
 <details>  
 <summary><h2>melon.InvalidImage</h2></summary>
@@ -28,6 +28,14 @@ List of all log types
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L9)   
 
 Table of all [melon.MODULEOBJ](https://github.com/melonstuff/melonlib/wiki/melon.MODULEOBJ)'s loaded  
+</details>  
+  
+<details>  
+<summary><h2>melon.version</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L26)   
+
+Version in major.minor.patch format, see [melon.ParseVersion](https://github.com/melonstuff/melonlib/wiki/melon#melonparseversion)  
 </details>  
   
 # Functions  
@@ -109,6 +117,15 @@ Dont use this
 </details>  
 
 Adds a log handler which just appends to the previous logtypes, returns the level of this handler  
+</details>  
+  
+<details open>  
+<summary><h2>melon.AddLoadHandler</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L37) ![internal](./images/internal.png)   
+<code>melon.AddLoadHandler()</code>  
+
+Adds a load handler for melonlib, sh_, cl_ and sv_ are all loadhandlers  
 </details>  
   
 <details open>  
@@ -1052,6 +1069,15 @@ Removes the given advisory immediately
 </details>  
   
 <details open>  
+<summary><h2>melon.LoadDirectory</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L50) ![internal](./images/internal.png)   
+<code>melon.LoadDirectory()</code>  
+
+Loads a directory recursively, for core use  
+</details>  
+  
+<details open>  
 <summary><h2>melon.LoadModule</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L84)   
@@ -1740,6 +1766,15 @@ If you dont understand the source for this, dont use it.
 <code>melon.__file_state__()</code>  
 
 If you dont understand the source for this, dont use it.  
+</details>  
+  
+<details open>  
+<summary><h2>melon.__load</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L117) ![internal](./images/internal.png)   
+<code>melon.__load()</code>  
+
+Loads everything in the library  
 </details>  
   
 <details open>  
@@ -2476,10 +2511,10 @@ Resets all fonts forcefully
   
 # Hooks  
 <details>  
-<summary><h2>M</h2></summary>
+<summary><h2>Melon:Debug</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_debug.lua#L29)   
-<code>M(time: [number](https://wiki.facepunch.com/gmod/number))</code>  
+<code>Melon:Debug(time: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -2493,10 +2528,60 @@ Called when [melon.Debug](https://github.com/melonstuff/melonlib/wiki/melon#melo
 </details>  
   
 <details>  
-<summary><h2>M</h2></summary>
+<summary><h2>Melon:DoneLoading</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L176)   
+<code>Melon:DoneLoading()</code>  
+
+Called after MelonLib is done loading entirely  
+  
+```lua  
+-- For using melonlib utilities from outside a module
+local function load()
+    AddCSLuaFile("some_cl_file.lua")
+    if CLIENT then
+        include("some_cl_file.lua")
+    end
+end
+hook.Add("Melon:DoneLoading", load)
+if melon then
+    load()
+end  
+```  
+</details>  
+  
+<details>  
+<summary><h2>Melon:DoneLoading:Core</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L136)   
+<code>Melon:DoneLoading:Core()</code>  
+
+Called after the core is loaded but before any modules are loaded  
+</details>  
+  
+<details>  
+<summary><h2>Melon:DoneLoading:Modules</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L152)   
+<code>Melon:DoneLoading:Modules()</code>  
+
+Called after all modules are done loading  
+</details>  
+  
+<details>  
+<summary><h2>Melon:DoneLoading:PreLoad</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L126)   
+<code>Melon:DoneLoading:PreLoad()</code>  
+
+Called before the core any modules are loaded  
+</details>  
+  
+<details>  
+<summary><h2>Melon:NetSchema:Recv</h2></summary>
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L40)   
-<code>M(data: [table](https://wiki.facepunch.com/gmod/table), ply: [Player](https://wiki.facepunch.com/gmod/PLAYER)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
+<code>Melon:NetSchema:Recv(data: [table](https://wiki.facepunch.com/gmod/table), ply: [Player](https://wiki.facepunch.com/gmod/PLAYER)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
@@ -2512,5 +2597,13 @@ Called when [melon.Debug](https://github.com/melonstuff/melonlib/wiki/melon#melo
 </details>  
 
 Called when a NetSchema message is sent  
+</details>  
+  
+<details>  
+<summary><h2>Melon:NewFileDetected</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L81) ![internal](./images/internal.png)   
+<code>Melon:NewFileDetected()</code>  
+  
 </details>  
   
