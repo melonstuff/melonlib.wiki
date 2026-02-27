@@ -1,0 +1,90 @@
+**melon.string**
+<hr>
+  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L19)   
+String manipulation library, think a templating engine
+Syntax is simple  
+[melon](https://github.com/melonstuff/melonlib/wiki/melon)  
+  
+```lua  
+melon.string.Format("nil nil nil", "first", "second", "third")
+melon.string.Format("indexing non-table (nil)", nil)
+melon.string.Format("indexing non-table (nil)", nil)
+melon.string.Format("nil", nil)
+melon.string.Format("<Error: Unknown Filter 'uppercase'>", "make this uppercase")
+melon.string.Format("the following is escaped: {uppercase($1)}")  
+```  
+# Functions  
+<details open>  
+<summary><h2>melon.string.CallFil</h2></summary>
+  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L78) ![internal](./images/internal.png)   
+<code>melon.string.CallFil()</code>  
+  
+</details>  
+  
+<details open>  
+<summary><h2>melon.string.Format</h2></summary>
+  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L98)   
+<code>melon.string.Format(fmt: [string](https://wiki.facepunch.com/gmod/string), args: [any](https://wiki.facepunch.com/gmod/any)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
+<details><summary>Argument and Return information</summary>
+  
+#### Arguments  
+| # | Name | Type | Description |   
+| --- | --- | --- | --- |   
+| 1 | fmt | [string](https://wiki.facepunch.com/gmod/string) | String format to use, see [melon.string] for a reference |   
+| 2 | args | [any](https://wiki.facepunch.com/gmod/any) | Any values to be passed to the formatter |   
+#### Returns  
+| # | Name | Type | Description |   
+| --- | --- | --- | --- |   
+| 1 | str | [string](https://wiki.facepunch.com/gmod/string) | Formatted string |   
+
+</details>  
+
+Formats a string using the melonlib formatter  
+</details>  
+  
+<details open>  
+<summary><h2>melon.string.ParseArgs</h2></summary>
+  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L123) ![internal](./images/internal.png)   
+<code>melon.string.ParseArgs()</code>  
+  
+</details>  
+  
+<details open>  
+<summary><h2>melon.string.Qualify</h2></summary>
+  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L33) ![internal](./images/internal.png)   
+<code>melon.string.Qualify()</code>  
+  
+</details>  
+  
+<details open>  
+<summary><h2>melon.string.QualifyFil</h2></summary>
+  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L55) ![internal](./images/internal.png)   
+<code>melon.string.QualifyFil()</code>  
+
+Extremely unsafe for user input  
+</details>  
+  
+<details open>  
+<summary><h2>melon.string.print</h2></summary>
+  
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/format/sh_stringformat.lua#L149)   
+<code>melon.string.print(fmt: [string](https://wiki.facepunch.com/gmod/string), args: [any](https://wiki.facepunch.com/gmod/any))</code>  
+<details><summary>Argument and Return information</summary>
+  
+#### Arguments  
+| # | Name | Type | Description |   
+| --- | --- | --- | --- |   
+| 1 | fmt | [string](https://wiki.facepunch.com/gmod/string) | String to be formatted, see [melon.string] for reference |   
+| 2 | args | [any](https://wiki.facepunch.com/gmod/any) | Arguments to be passed to the formatter |   
+
+</details>  
+
+Formats and prints the given format, quick function  
+</details>  
+  
