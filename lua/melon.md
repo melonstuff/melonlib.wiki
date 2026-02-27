@@ -27,7 +27,7 @@ List of all log types
    
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L9)   
 
-Table of all [melon.MODULEOBJ](https://github.com/melonstuff/melonlib/wiki/melon.MODULEOBJ)'s loaded  
+Table of all [melon.MODULEOBJ](https://github.com/melonstuff/melonlib/wiki/melon#melonmoduleobj)'s loaded  
 </details>  
   
 <details>  
@@ -743,7 +743,7 @@ For use in 2d rendering hooks, create a font if it doesnt exist with the given s
 | 1 | gen | [melon.FontGeneratorObject](melon.FontGeneratorObject) | [melon.FontGeneratorObject] that has the given font |   
 
 </details>  
-Creates a [melon.FontGeneratorObject](https://github.com/melonstuff/melonlib/wiki/melon.FontGeneratorObject), an object that allows you to use the font system to
+Creates a [melon.FontGeneratorObject](https://github.com/melonstuff/melonlib/wiki/melon#melonfontgeneratorobject), an object that allows you to use the font system to
 consistently create fonts of the same font without constant config indexing.  
 </details>  
   
@@ -846,7 +846,7 @@ Gets a players avatar image from the cache if it exists and initiates downloadin
 | 1 | builder | [melon.GradientBuilderObj](melon.GradientBuilderObj) | The gradient builder object |   
 
 </details>  
-Creates a [melon.GradientBuilderObj](https://github.com/melonstuff/melonlib/wiki/melon.GradientBuilderObj) object
+Creates a [melon.GradientBuilderObj](https://github.com/melonstuff/melonlib/wiki/melon#melongradientbuilderobj) object
 The following example creates an image that looks like:
 !invalidlink(img)(https://i.imgur.com/Nno9xEz.png)  
   
@@ -881,7 +881,7 @@ end )
 
 </details>  
 
-Creates a [melon.GridObject](https://github.com/melonstuff/melonlib/wiki/melon.GridObject)  
+Creates a [melon.GridObject](https://github.com/melonstuff/melonlib/wiki/melon#melongridobject)  
 </details>  
   
 <details open>  
@@ -1131,7 +1131,7 @@ Formats and logs a message, also calls the hook `Melon:Log` with the logdata
 
 </details>  
 
-Get the [melon.MODULEOBJ](https://github.com/melonstuff/melonlib/wiki/melon.MODULEOBJ) of the given name if it exists.  
+Get the [melon.MODULEOBJ](https://github.com/melonstuff/melonlib/wiki/melon#melonmoduleobj) of the given name if it exists.  
 </details>  
   
 <details open>  
@@ -1192,7 +1192,7 @@ Automatically caches and returns materials, helper function for rendering hooks,
 
 </details>  
 
-Creates a new [melon.STREAM](https://github.com/melonstuff/melonlib/wiki/melon.STREAM) object, initialized without any data  
+Creates a new [melon.STREAM](https://github.com/melonstuff/melonlib/wiki/melon#melonstream) object, initialized without any data  
 </details>  
   
 <details open>  
@@ -1259,7 +1259,7 @@ If no options are given, accepts all
 | 1 | url | [melon.URL](melon.URL) | The parsed URL object |   
 
 </details>  
-Parses a string URL into a [melon.URL](https://github.com/melonstuff/melonlib/wiki/melon.URL) object or nil if it failed
+Parses a string URL into a [melon.URL](https://github.com/melonstuff/melonlib/wiki/melon#melonurl) object or nil if it failed
 This function is slow, cache its results, also its only really designed for http/https URLs  
 </details>  
   
@@ -1358,7 +1358,7 @@ Creates a promise
 
 </details>  
 
-Creates a [melon.PromiseErrorObj](https://github.com/melonstuff/melonlib/wiki/melon.PromiseErrorObj)  
+Creates a [melon.PromiseErrorObj](https://github.com/melonstuff/melonlib/wiki/melon#melonpromiseerrorobj)  
 </details>  
   
 <details open>  
@@ -1469,7 +1469,7 @@ Creates a resolved promise
 
 </details>  
 
-Runs a table of [melon.PromiseObj](https://github.com/melonstuff/melonlib/wiki/melon.PromiseObj)es  
+Runs a table of [melon.PromiseObj](https://github.com/melonstuff/melonlib/wiki/melon#melonpromiseobj)es  
 </details>  
   
 <details open>  
@@ -2499,6 +2499,14 @@ Log types
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sv_clearcmd.lua#L9)   
 
 "Clears" the console by spamming it with a bunch of empty space  
+</details>  
+  
+<details>  
+<summary><h2>melon_raw_reload</h2></summary>
+   
+[![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L190)   
+
+Reloads melonlib  
 </details>  
   
 <details>  

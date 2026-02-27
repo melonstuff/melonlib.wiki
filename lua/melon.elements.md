@@ -597,14 +597,14 @@ Handles applying animation progress, read the source before replacing the Paint 
 <summary><h2>melon.elements.Tabs:AddFutureTab</h2></summary>
    
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/elements/cl_tabs.lua#L62)   
-<code>melon.elements.Tabs:AddFutureTab(name: [any](https://wiki.facepunch.com/gmod/any), fn: [func](https://wiki.facepunch.com/gmod/function)(name: [self](melon.elements.Tabs)) -> tab)</code>  
+<code>melon.elements.Tabs:AddFutureTab(name: [any](https://wiki.facepunch.com/gmod/any), [fn](https://wiki.facepunch.com/gmod/function)(name: [self](melon.elements.Tabs)) -> [Panel](https://wiki.facepunch.com/gmod/Panel))</code>  
 <details><summary>Argument and Return information</summary>
   
 #### Arguments  
 | # | Name | Type | Description |   
 | --- | --- | --- | --- |   
 | 1 | name | [any](https://wiki.facepunch.com/gmod/any) | Identifier for the tab |   
-| 2 | fn | [func](https://wiki.facepunch.com/gmod/function)(name: [self](melon.elements.Tabs)) -> tab | Function to run to generate the tab |   
+| 2 | fn | [fn](https://wiki.facepunch.com/gmod/function)(name: [self](melon.elements.Tabs)) -> [Panel](https://wiki.facepunch.com/gmod/Panel) | Function to run to generate the tab |   
 
 </details>  
 
