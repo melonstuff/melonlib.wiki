@@ -1,6 +1,6 @@
 **melon.tool**
 <hr>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L9)   
 
 Handles runtime (non-file) STool creation  
@@ -8,7 +8,7 @@ Handles runtime (non-file) STool creation
 # Functions  
 <details open>  
 <summary><h2>melon.tool.LoadToolObj</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L20) ![internal](./images/internal.png)   
 <code>melon.tool.LoadToolObj()</code>  
   
@@ -16,7 +16,7 @@ Handles runtime (non-file) STool creation
   
 <details open>  
 <summary><h2>melon.tool.New</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L48)   
 <code>melon.tool.New(class: [string](https://wiki.facepunch.com/gmod/string), t: [table](https://wiki.facepunch.com/gmod/table)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
@@ -38,7 +38,7 @@ Defines a new hotloaded tool
   
 <details open>  
 <summary><h2>melon.tool.OnReload</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L103) ![internal](./images/internal.png)   
 <code>melon.tool.OnReload()</code>  
   
@@ -46,7 +46,7 @@ Defines a new hotloaded tool
   
 <details open>  
 <summary><h2>melon.tool.Register</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_tool.lua#L85) ![internal](./images/internal.png)   
 <code>melon.tool.Register()</code>  
 

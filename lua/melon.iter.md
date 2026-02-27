@@ -1,6 +1,6 @@
 **melon.iter**
 <hr>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L8)   
 
 Contains functions relating to custom iterators  
@@ -8,7 +8,7 @@ Contains functions relating to custom iterators
 # Functions  
 <details open>  
 <summary><h2>melon.iter.Break</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L146)   
 <code>melon.iter.Break()</code>  
 Breaks the current iter
@@ -17,7 +17,7 @@ Only to be called inside a [melon.iter.NewIter](https://github.com/melonstuff/me
   
 <details open>  
 <summary><h2>melon.iter.GetState</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L92)   
 <code>melon.iter.GetState(lvl: [number](https://wiki.facepunch.com/gmod/number)) -> [table](https://wiki.facepunch.com/gmod/table)?</code>  
 <details><summary>Argument and Return information</summary>
@@ -38,7 +38,7 @@ Gets a stack state from the given level, providing 0 gives you the Top
   
 <details open>  
 <summary><h2>melon.iter.Goto</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L127)   
 <code>melon.iter.Goto(i: [number](https://wiki.facepunch.com/gmod/number), lvl: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
@@ -56,7 +56,7 @@ Only to be called inside a [melon.iter.NewIter](https://github.com/melonstuff/me
   
 <details open>  
 <summary><h2>melon.iter.NewIter</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L23)   
 <code>melon.iter.NewIter(input: [fn](https://wiki.facepunch.com/gmod/function)) -> [fn](https://wiki.facepunch.com/gmod/function)</code>  
 <details><summary>Argument and Return information</summary>
@@ -77,7 +77,7 @@ This is only designed for non state-altering iterators that are number indexed
   
 <details open>  
 <summary><h2>melon.iter.Next</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L165)   
 <code>melon.iter.Next(offset?: [number](https://wiki.facepunch.com/gmod/number)) -> [any](https://wiki.facepunch.com/gmod/any)?</code>  
 <details><summary>Argument and Return information</summary>
@@ -98,7 +98,7 @@ Returns the next value in the iterator
   
 <details open>  
 <summary><h2>melon.iter.ReverseArgs</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L182)   
 <code>melon.iter.ReverseArgs() -> </code>  
 <details><summary>Argument and Return information</summary>
@@ -119,7 +119,7 @@ Reverses the given arguments
   
 <details open>  
 <summary><h2>melon.iter.SetOverflowProtect</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L69)   
 <code>melon.iter.SetOverflowProtect([number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
@@ -136,7 +136,7 @@ Sets the number of iterations before all iterators cancel
   
 <details open>  
 <summary><h2>melon.iter.Skip</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L105)   
 <code>melon.iter.Skip(i: [number](https://wiki.facepunch.com/gmod/number), lvl: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
@@ -154,7 +154,7 @@ Only to be called inside a [melon.iter.NewIter](https://github.com/melonstuff/me
   
 <details open>  
 <summary><h2>melon.iter.Top</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L80)   
 <code>melon.iter.Top() -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>

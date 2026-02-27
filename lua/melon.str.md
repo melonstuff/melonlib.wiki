@@ -1,6 +1,6 @@
 **melon.str**
 <hr>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_str.lua#L9)   
 
 Contains string analysis functions  
@@ -8,7 +8,7 @@ Contains string analysis functions
 # Functions  
 <details open>  
 <summary><h2>melon.str.Chars</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_str.lua#L21)   
 <code>melon.str.Chars([string](https://wiki.facepunch.com/gmod/string)) -> char, [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
@@ -30,7 +30,7 @@ Iterates over a strings contents
   
 <details open>  
 <summary><h2>melon.str.CompareSub</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_str.lua#L42)   
 <code>melon.str.CompareSub(input: [string](https://wiki.facepunch.com/gmod/string), cmp: [string](https://wiki.facepunch.com/gmod/string), index: [number](https://wiki.facepunch.com/gmod/number)) -> [bool](https://wiki.facepunch.com/gmod/boolean)</code>  
 <details><summary>Argument and Return information</summary>
@@ -53,7 +53,7 @@ Checks if a string is within the given input string at the given index, includin
   
 <details open>  
 <summary><h2>melon.str.Split</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_str.lua#L57)   
 <code>melon.str.Split([string](https://wiki.facepunch.com/gmod/string), delimiter: [string](https://wiki.facepunch.com/gmod/string), times?: [number](https://wiki.facepunch.com/gmod/number)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
@@ -76,7 +76,7 @@ Providing nil to times will split infinitely
   
 <details open>  
 <summary><h2>melon.str.SplitN</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_str.lua#L123)   
 <code>melon.str.SplitN([string](https://wiki.facepunch.com/gmod/string), [number](https://wiki.facepunch.com/gmod/number)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
@@ -98,7 +98,7 @@ Splits the input string so N chars are in every sub-string
   
 <details open>  
 <summary><h2>melon.str.SplitOnce</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_str.lua#L90)   
 <code>melon.str.SplitOnce([string](https://wiki.facepunch.com/gmod/string), delim: [string](https://wiki.facepunch.com/gmod/string)) -> [string](https://wiki.facepunch.com/gmod/string), [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
@@ -121,7 +121,7 @@ Splits a string once given the arbitrary sized delimiter
   
 <details open>  
 <summary><h2>melon.str.SplitOnceX</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_str.lua#L107)   
 <code>melon.str.SplitOnceX([string](https://wiki.facepunch.com/gmod/string), delim: [string](https://wiki.facepunch.com/gmod/string)) -> [string](https://wiki.facepunch.com/gmod/string), [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>

@@ -1,6 +1,6 @@
 **melon.noise**
 <hr>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_noise.lua#L9)   
 
 Handles noise generation and materials  
@@ -8,7 +8,7 @@ Handles noise generation and materials
 # Functions  
 <details open>  
 <summary><h2>melon.noise.Draw</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_noise.lua#L48)   
 <code>melon.noise.Draw(x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number), xoff: [number](https://wiki.facepunch.com/gmod/number), yoff: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
@@ -30,7 +30,7 @@ Draws the noise material with the given offsets
   
 <details open>  
 <summary><h2>melon.noise.DrawRandomPixel</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_noise.lua#L60) ![internal](./images/internal.png)   
 <code>melon.noise.DrawRandomPixel()</code>  
 
@@ -39,7 +39,7 @@ Adds a pixel to the material
   
 <details open>  
 <summary><h2>melon.noise.GetMaterial</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_noise.lua#L32)   
 <code>melon.noise.GetMaterial() -> [IMaterial](https://wiki.facepunch.com/gmod/IMaterial)</code>  
 <details><summary>Argument and Return information</summary>

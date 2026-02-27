@@ -1,6 +1,6 @@
 **melon.table**
 <hr>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L9)   
 
 Contains table helpers  
@@ -8,7 +8,7 @@ Contains table helpers
 # Functions  
 <details open>  
 <summary><h2>melon.table.Insert</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L47)   
 <code>melon.table.Insert([table](https://wiki.facepunch.com/gmod/table), [any](https://wiki.facepunch.com/gmod/any), [number](https://wiki.facepunch.com/gmod/number)?) -> [number](https://wiki.facepunch.com/gmod/number)</code>  
 <details><summary>Argument and Return information</summary>
@@ -31,7 +31,7 @@ Identical to `table.insert()`, except the index value is last so it can be omitt
   
 <details open>  
 <summary><h2>melon.table.Pop</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L31)   
 <code>melon.table.Pop([table](https://wiki.facepunch.com/gmod/table)) -> [any](https://wiki.facepunch.com/gmod/any)?</code>  
 <details><summary>Argument and Return information</summary>
@@ -52,7 +52,7 @@ Removes the last element from the table
   
 <details open>  
 <summary><h2>melon.table.Top</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/extensions/sh_table.lua#L19)   
 <code>melon.table.Top([table](https://wiki.facepunch.com/gmod/table)) -> [any](https://wiki.facepunch.com/gmod/any)?</code>  
 <details><summary>Argument and Return information</summary>

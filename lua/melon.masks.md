@@ -1,6 +1,6 @@
 **melon.masks**
 <hr>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L18)   
 An alternative to stencils that samples a texture
 For reference:
@@ -10,7 +10,7 @@ The source is the text, or the thing with alpha
 # Functions  
 <details open>  
 <summary><h2>melon.masks.And</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L92)   
 <code>melon.masks.And(kind: melon.masks.KIND_)</code>  
 <details><summary>Argument and Return information</summary>
@@ -29,7 +29,7 @@ You still need to call End
   
 <details open>  
 <summary><h2>melon.masks.End</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L120)   
 <code>melon.masks.End(kind: melon.masks.KIND_, x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number))</code>  
 <details><summary>Argument and Return information</summary>
@@ -50,7 +50,7 @@ See the module declaration for an explaination
   
 <details open>  
 <summary><h2>melon.masks.EndToTexture</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L151)   
 <code>melon.masks.EndToTexture(tex: [ITexture](https://wiki.facepunch.com/gmod/ITexture), kind: melon.masks.KIND_)</code>  
 <details><summary>Argument and Return information</summary>
@@ -68,7 +68,7 @@ Stops the source render and renders everything to the given ITexture
   
 <details open>  
 <summary><h2>melon.masks.Source</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L73)   
 <code>melon.masks.Source()</code>  
 Stops the destination render
@@ -78,7 +78,7 @@ See the module declaration for an explaination
   
 <details open>  
 <summary><h2>melon.masks.Start</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L60)   
 <code>melon.masks.Start()</code>  
 Starts the mask destination render
@@ -89,7 +89,7 @@ See the module declaration for an explaination
 # Enumerations  
 <details>  
 <summary><h2>melon.masks.KIND</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_masks.lua#L49)   
 
 Determines the type of mask were rendering  

@@ -1,6 +1,6 @@
 **melon.sql**
 <hr>
-  
+   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L9)   
 
 Contains everything needed to interact with multiple SQL drivers  
@@ -8,7 +8,7 @@ Contains everything needed to interact with multiple SQL drivers
 # Functions  
 <details open>  
 <summary><h2>melon.sql.NewConnection</h2></summary>
-  
+   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L18)   
 <code>melon.sql.NewConnection() -> [melon.sql.Connection](melon.sql.Connection)</code>  
 <details><summary>Argument and Return information</summary>
@@ -25,7 +25,7 @@ Creates a new connection object
   
 <details open>  
 <summary><h2>melon.sql.QueryParse</h2></summary>
-  
+   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_parsers.lua#L15)   
 <code>melon.sql.QueryParse(query: [string](https://wiki.facepunch.com/gmod/string), escape: func, values: [table](https://wiki.facepunch.com/gmod/table)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
@@ -49,7 +49,7 @@ Takes an input query with the placeholder `??` or `?<number>?`, eg. `SELECT * FR
 # Classes  
 <details open>  
 <summary><h2>melon.sql.Connection</h2></summary>
-  
+   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L36)   
 
 The central SQL connection that handles I/O  
@@ -68,7 +68,7 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L124) <details open>  
 <summary><h2>melon.sql.Connection:QueryNoResult</h2></summary>
-  
+   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L124)   
 <code>melon.sql.Connection:QueryNoResult(adapters: [table](https://wiki.facepunch.com/gmod/table), ...values: [any](https://wiki.facepunch.com/gmod/any)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
@@ -91,7 +91,7 @@ Sends a query to the connection
   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L82) <details open>  
 <summary><h2>melon.sql.Connection:Query</h2></summary>
-  
+   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L82)   
 <code>melon.sql.Connection:Query(done: func, adapters: [table](https://wiki.facepunch.com/gmod/table), ...values: [any](https://wiki.facepunch.com/gmod/any)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
@@ -115,7 +115,7 @@ Sends a query to the connection and calls done with whatever the query returned
   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L57) <details open>  
 <summary><h2>melon.sql.Connection:Connect</h2></summary>
-  
+   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sql/sv_connection.lua#L57)   
 <code>melon.sql.Connection:Connect()</code>  
 

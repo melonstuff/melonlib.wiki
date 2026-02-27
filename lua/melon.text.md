@@ -1,6 +1,6 @@
 **melon.text**
 <hr>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_text.lua#L10)   
 
 Misc text handling functions  
@@ -8,7 +8,7 @@ Misc text handling functions
 # Functions  
 <details open>  
 <summary><h2>melon.text.AddDelimiter</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_text.lua#L21)   
 <code>melon.text.AddDelimiter(delimiter: char)</code>  
 <details><summary>Argument and Return information</summary>
@@ -25,7 +25,7 @@ Adds a delimiter for string splitting, wrapping, selection, etc
   
 <details open>  
 <summary><h2>melon.text.Ellipses</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_text.lua#L109)   
 <code>melon.text.Ellipses(text: [string](https://wiki.facepunch.com/gmod/string), font: [string](https://wiki.facepunch.com/gmod/string), w: [number](https://wiki.facepunch.com/gmod/number)) -> [string](https://wiki.facepunch.com/gmod/string)</code>  
 <details><summary>Argument and Return information</summary>
@@ -48,7 +48,7 @@ VERY SLOW, cache this result.
   
 <details open>  
 <summary><h2>melon.text.Wrap</h2></summary>
-  
+   
 [![client](./images/client.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_text.lua#L43)   
 <code>melon.text.Wrap(text: [string](https://wiki.facepunch.com/gmod/string), font: [string](https://wiki.facepunch.com/gmod/string), w: [number](https://wiki.facepunch.com/gmod/number), x: [number](https://wiki.facepunch.com/gmod/number), notrim: [bool](https://wiki.facepunch.com/gmod/boolean)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>

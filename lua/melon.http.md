@@ -1,6 +1,6 @@
 **melon.http**
 <hr>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_delay_http.lua#L9)   
 
 HTTP wrapper that runs http requests when available  
@@ -8,7 +8,7 @@ HTTP wrapper that runs http requests when available
 # Functions  
 <details open>  
 <summary><h2>melon.http.Generator</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_delay_http.lua#L36) ![internal](./images/internal.png)   
 <code>melon.http.Generator(type: [string](https://wiki.facepunch.com/gmod/string)) -> [fn](https://wiki.facepunch.com/gmod/function)</code>  
 <details><summary>Argument and Return information</summary>
@@ -29,7 +29,7 @@ Generates a new function to create a request of the given type
   
 <details open>  
 <summary><h2>melon.http.Get</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_delay_http.lua#L81)   
 <code>melon.http.Get(url: [string](https://wiki.facepunch.com/gmod/string), onsuccess: [fn](https://wiki.facepunch.com/gmod/function), onfailure: [fn](https://wiki.facepunch.com/gmod/function), headers: [table](https://wiki.facepunch.com/gmod/table))</code>  
 <details><summary>Argument and Return information</summary>
@@ -49,7 +49,7 @@ Make a GET request with melon.HTTP
   
 <details open>  
 <summary><h2>melon.http.Head</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_delay_http.lua#L93)   
 <code>melon.http.Head(url: [string](https://wiki.facepunch.com/gmod/string), onsuccess: [fn](https://wiki.facepunch.com/gmod/function), onfailure: [fn](https://wiki.facepunch.com/gmod/function), headers: [table](https://wiki.facepunch.com/gmod/table))</code>  
 <details><summary>Argument and Return information</summary>
@@ -69,7 +69,7 @@ Make a HEAD request with melon.HTTP
   
 <details open>  
 <summary><h2>melon.http.Post</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_delay_http.lua#L69)   
 <code>melon.http.Post(url: [string](https://wiki.facepunch.com/gmod/string), onsuccess: [fn](https://wiki.facepunch.com/gmod/function), onfailure: [fn](https://wiki.facepunch.com/gmod/function), headers: [table](https://wiki.facepunch.com/gmod/table))</code>  
 <details><summary>Argument and Return information</summary>

@@ -1,6 +1,6 @@
 **melon.net**
 <hr>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net.lua#L14)   
 
 Network handlers and abstractions  
@@ -8,7 +8,7 @@ Network handlers and abstractions
 # Functions  
 <details open>  
 <summary><h2>melon.net.AwaitNotify</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L68)   
 <code>melon.net.AwaitNotify(id: [string](https://wiki.facepunch.com/gmod/string), on: function)</code>  
 <details><summary>Argument and Return information</summary>
@@ -37,7 +37,7 @@ net.SendToServer()
   
 <details open>  
 <summary><h2>melon.net.ClearAwait</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L79)   
 <code>melon.net.ClearAwait(id: [string](https://wiki.facepunch.com/gmod/string))</code>  
 <details><summary>Argument and Return information</summary>
@@ -54,7 +54,7 @@ Removes an await notification callback
   
 <details open>  
 <summary><h2>melon.net.Notify</h2></summary>
-  
+   
 [![server](./images/server.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L41)   
 <code>melon.net.Notify(ply: [Player](https://wiki.facepunch.com/gmod/PLAYER), id: [string](https://wiki.facepunch.com/gmod/string), type: melon.net.NOTIFY_, data: [any](https://wiki.facepunch.com/gmod/any))</code>  
 <details><summary>Argument and Return information</summary>
@@ -87,15 +87,15 @@ end )
   
 <details open>  
 <summary><h2>melon.net.Recv</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net.lua#L81)   
 > [!NOTE]  
-> This is an alias of [melon.net.Watch](https://github.com/melonstuff/melonlib/wiki/melon.net#melonnetwatch)  
+> This is an alias of [melon.net.Watch](https://github.com/melonstuff/melonlib/wiki/melon.net#melonnetwatch)   
 </details>  
   
 <details open>  
 <summary><h2>melon.net.Schema</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L91)   
 <code>melon.net.Schema(identifier: [string](https://wiki.facepunch.com/gmod/string)) -> [melon.net.SchemaObj](melon.net.SchemaObj)</code>  
 <details><summary>Argument and Return information</summary>
@@ -133,14 +133,19 @@ melon.net.Schema("some_other_schema")
     --- Contains an optional integer
     :Value("TestInteger", melon.net.TYPE_INTEGER, true)
 --- Due to this being used as a sub-schema, it does not need a recv assigned to it
-schema:Send(nil
+schema:Send({
+    SomeString = "hi!",
+    SomeSchema = {
+        TestString = "hello!",
+        --- Omitting TestInteger
+    }
 }, player) --- Sending to `player`, if youre sending to the server from the client this can be omitted  
 ```  
 </details>  
   
 <details open>  
 <summary><h2>melon.net.SchemaFromTable</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L107)   
 <code>melon.net.SchemaFromTable(name: [string](https://wiki.facepunch.com/gmod/string), tbl: [table](https://wiki.facepunch.com/gmod/table), done: [table](https://wiki.facepunch.com/gmod/table)) -> [melon.net.SchemaObj](melon.net.SchemaObj)</code>  
 <details><summary>Argument and Return information</summary>
@@ -164,7 +169,7 @@ Due to this features immediate use case, every value is optional by default
   
 <details open>  
 <summary><h2>melon.net.Unwatch</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net.lua#L72)   
 <code>melon.net.Unwatch(msg: [string](https://wiki.facepunch.com/gmod/string), name: [string](https://wiki.facepunch.com/gmod/string))</code>  
 <details><summary>Argument and Return information</summary>
@@ -186,7 +191,7 @@ melon.net.Unwatch("ping_net_name", "Other Identifier")
   
 <details open>  
 <summary><h2>melon.net.Watch</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net.lua#L47)   
 <code>melon.net.Watch(msg: [string](https://wiki.facepunch.com/gmod/string), name: [string](https://wiki.facepunch.com/gmod/string), callback: [fn](https://wiki.facepunch.com/gmod/function))</code>  
 <details><summary>Argument and Return information</summary>
@@ -218,7 +223,7 @@ end )
 # Classes  
 <details open>  
 <summary><h2>melon.net.SchemaObj</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L198)   
 
 Net Schema Object  
@@ -231,7 +236,7 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L255) ![internal](./images/internal.png) <details open>  
 <summary><h2>melon.net.SchemaObj:Init</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L255) ![internal](./images/internal.png)   
 <code>melon.net.SchemaObj:Init()</code>  
 
@@ -241,7 +246,7 @@ Internal initialization for a Schema Object
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L243) <details open>  
 <summary><h2>melon.net.SchemaObj:RecvOn</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L243)   
 <code>melon.net.SchemaObj:RecvOn(on: melon.net.RECV_ON_) -> self</code>  
 <details><summary>Argument and Return information</summary>
@@ -265,7 +270,7 @@ and the server has to sit there and take it, just to reject it later
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L332) <details open>  
 <summary><h2>melon.net.SchemaObj:Array</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L332)   
 <code>melon.net.SchemaObj:Array(name: [string](https://wiki.facepunch.com/gmod/string), type: melon.net.TYPE_, optional?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> self</code>  
 <details><summary>Argument and Return information</summary>
@@ -289,7 +294,7 @@ Tables are always scrubbed for server safety
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L227) <details open>  
 <summary><h2>melon.net.SchemaObj:Recv</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L227)   
 <code>melon.net.SchemaObj:Recv(data: [table](https://wiki.facepunch.com/gmod/table), sender: [Player](https://wiki.facepunch.com/gmod/PLAYER), obj: SchemaObj)</code>  
 <details><summary>Argument and Return information</summary>
@@ -309,7 +314,7 @@ You should treat this like a method even though it isnt really one, as seen in t
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L453) <details open>  
 <summary><h2>melon.net.SchemaObj:Send</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L453)   
 <code>melon.net.SchemaObj:Send(tbl: [table](https://wiki.facepunch.com/gmod/table), to: Player|table) -> [bool](https://wiki.facepunch.com/gmod/boolean)?</code>  
 <details><summary>Argument and Return information</summary>
@@ -332,7 +337,7 @@ Writes the actual net.Write* calls to the netbuffer
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L563) <details open>  
 <summary><h2>melon.net.SchemaObj:Read</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L563)   
 <code>melon.net.SchemaObj:Read() -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
@@ -350,7 +355,7 @@ Reads the schema table from the net message
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L503) ![internal](./images/internal.png) <details open>  
 <summary><h2>melon.net.SchemaObj:WriteValue</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L503) ![internal](./images/internal.png)   
 <code>melon.net.SchemaObj:WriteValue()</code>  
   
@@ -359,7 +364,7 @@ Reads the schema table from the net message
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L354) <details open>  
 <summary><h2>melon.net.SchemaObj:Validate</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L354)   
 <code>melon.net.SchemaObj:Validate(args: [table](https://wiki.facepunch.com/gmod/table)) -> [bool](https://wiki.facepunch.com/gmod/boolean)?, [number](https://wiki.facepunch.com/gmod/number), [any](https://wiki.facepunch.com/gmod/any)</code>  
 <details><summary>Argument and Return information</summary>
@@ -383,7 +388,7 @@ Is the argument table provided valid to this schema
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L293) <details open>  
 <summary><h2>melon.net.SchemaObj:Value</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L293)   
 <code>melon.net.SchemaObj:Value(name: [string](https://wiki.facepunch.com/gmod/string), type: melon.net.TYPE_, optional?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> self</code>  
 <details><summary>Argument and Return information</summary>
@@ -407,7 +412,7 @@ Adds a value row to the schema
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L582) ![internal](./images/internal.png) <details open>  
 <summary><h2>melon.net.SchemaObj:ReadValue</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L582) ![internal](./images/internal.png)   
 <code>melon.net.SchemaObj:ReadValue()</code>  
   
@@ -416,7 +421,7 @@ Adds a value row to the schema
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L277) ![internal](./images/internal.png) <details open>  
 <summary><h2>melon.net.SchemaObj:Add</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L277) ![internal](./images/internal.png)   
 <code>melon.net.SchemaObj:Add()</code>  
   
@@ -425,7 +430,7 @@ Adds a value row to the schema
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L372) ![internal](./images/internal.png) <details open>  
 <summary><h2>melon.net.SchemaObj:ValidateValue</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L372) ![internal](./images/internal.png)   
 <code>melon.net.SchemaObj:ValidateValue()</code>  
   
@@ -434,7 +439,7 @@ Adds a value row to the schema
   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L310) <details open>  
 <summary><h2>melon.net.SchemaObj:Schema</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L310)   
 <code>melon.net.SchemaObj:Schema(name: [string](https://wiki.facepunch.com/gmod/string), identifier: [string](https://wiki.facepunch.com/gmod/string), optional?: [bool](https://wiki.facepunch.com/gmod/boolean)) -> self</code>  
 <details><summary>Argument and Return information</summary>
@@ -459,7 +464,7 @@ Adds a schema row to the schema, used to send nested schemas
 # Enumerations  
 <details>  
 <summary><h2>melon.net.RECV_ON</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L149)   
   
 | Name | Description |   
@@ -471,7 +476,7 @@ Adds a schema row to the schema, used to send nested schemas
   
 <details>  
 <summary><h2>melon.net.TYPE</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_schema.lua#L169)   
   
 | Name | Description |   

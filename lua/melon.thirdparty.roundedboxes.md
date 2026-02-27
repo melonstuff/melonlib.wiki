@@ -1,6 +1,6 @@
 **melon.thirdparty.RoundedBoxes**
 <hr>
-  
+   
 > [!IMPORTANT]  
 > This module is undocumented, realm information might not be accurate.  
   
@@ -8,7 +8,7 @@
 # Functions  
 <details open>  
 <summary><h2>melon.thirdparty.RoundedBoxes.RoundedBox</h2></summary>
-  
+   
 [![shared](./images/shared.png)](https://wiki.facepunch.com/gmod/States) [![link](./images/link.png)](https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/thirdparty/cl_melons_rounded_boxes.lua#L52)   
 <code>melon.thirdparty.RoundedBoxes.RoundedBox(radius: [number](https://wiki.facepunch.com/gmod/number), x: [number](https://wiki.facepunch.com/gmod/number), y: [number](https://wiki.facepunch.com/gmod/number), w: [number](https://wiki.facepunch.com/gmod/number), h: [number](https://wiki.facepunch.com/gmod/number), bl: [number](https://wiki.facepunch.com/gmod/number), tl: [number](https://wiki.facepunch.com/gmod/number), tr: [number](https://wiki.facepunch.com/gmod/number), br: [number](https://wiki.facepunch.com/gmod/number), detail: [number](https://wiki.facepunch.com/gmod/number)) -> [table](https://wiki.facepunch.com/gmod/table)</code>  
 <details><summary>Argument and Return information</summary>
@@ -37,7 +37,7 @@ Generates a rounded box polygon
   
 ```lua  
 local mat = Material("vgui/gradient-l")
-local PANEL = vgui.Register("RoundedGradient", nil, "Panel")
+local PANEL = vgui.Register("RoundedGradient", {}, "Panel")
 function PANEL:PerformLayout(w, h)
     self.background = melon.thirdparty.RoundedBoxes.RoundedBox(w / 4, 0, 0, w, h)
 end
