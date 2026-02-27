@@ -27,7 +27,7 @@ List of all log types
    
 <a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/misc/sh_modules.lua#L9">![link](./images/link.png)</a>   
 
-Table of all <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonmoduleobj">melon.MODULEOBJ</a>'s loaded  
+Table of all <a href="#melonmoduleobj">melon.MODULEOBJ</a>'s loaded  
 </details>  
   
 <details>  
@@ -35,7 +35,7 @@ Table of all <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonmod
    
 <a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/autorun/sh_melon_lib_init.lua#L26">![link](./images/link.png)</a>   
 
-Version in major.minor.patch format, see <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonparseversion">melon.ParseVersion</a>  
+Version in major.minor.patch format, see <a href="#melonparseversion">melon.ParseVersion</a>  
 </details>  
   
 # Functions  
@@ -63,7 +63,7 @@ Good replacement for AccessorFunc
    
 <a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_accessors.lua#L40">![link](./images/link.png)</a>   
 > [!NOTE]  
-> This is an alias of [melon.AccessorTable](https://github.com/melonstuff/melonlib/wiki/melon#melonaccessortable)   
+> This is an alias of [melon.AccessorTable](#melonaccessortable)   
 </details>  
   
 <details open>  
@@ -239,7 +239,7 @@ Asserts that the expression is explicitly true, truey is not accepted.
 | 1 | bool | [bool](https://wiki.facepunch.com/gmod/boolean) | Did the assertion fail |   
 
 </details>  
-Asserts that `lhs == rhs`, otherwise we <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonlog">melon.Log</a> an error
+Asserts that `lhs == rhs`, otherwise we <a href="#melonlog">melon.Log</a> an error
 Note that the first two arguments to the formatter are `lhs` and `rhs`  
 </details>  
   
@@ -269,7 +269,7 @@ Note that the first two arguments to the formatter are `lhs` and `rhs`
 
 </details>  
 
-Deserialized a table serialized with <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonquickserialize">melon.QuickSerialize</a>  
+Deserialized a table serialized with <a href="#melonquickserialize">melon.QuickSerialize</a>  
 </details>  
   
 <details open>  
@@ -413,7 +413,7 @@ Registers or calls (if no fn is provided) a "named debug" test, for convenient r
 
 </details>  
 
-Identical to <a href="https://github.com/melonstuff/melonlib/wiki/melon#melondebug">melon.Debug</a> except its on a slight delay to stop double refreshing  
+Identical to <a href="#melondebug">melon.Debug</a> except its on a slight delay to stop double refreshing  
 </details>  
   
 <details open>  
@@ -449,7 +449,7 @@ Creates a debug panel containing the given function, lay this out in fun()
 
 </details>  
 
-Creates a debug panel containing the given function, lay this out in fun(), visual and functional improvement of <a href="https://github.com/melonstuff/melonlib/wiki/melon#melondebugpanel">melon.DebugPanel</a>  
+Creates a debug panel containing the given function, lay this out in fun(), visual and functional improvement of <a href="#melondebugpanel">melon.DebugPanel</a>  
 </details>  
   
 <details open>  
@@ -659,7 +659,7 @@ Draw an image, handles loading and everything else for you, for use in a 2d rend
 
 </details>  
 
-Identical to <a href="https://github.com/melonstuff/melonlib/wiki/melon#melondrawimage">melon.DrawImage</a> except draws it rotated  
+Identical to <a href="#melondrawimage">melon.DrawImage</a> except draws it rotated  
 </details>  
   
 <details open>  
@@ -743,7 +743,7 @@ For use in 2d rendering hooks, create a font if it doesnt exist with the given s
 | 1 | gen | [melon.FontGeneratorObject](melon.FontGeneratorObject) | [melon.FontGeneratorObject] that has the given font |   
 
 </details>  
-Creates a <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonfontgeneratorobject">melon.FontGeneratorObject</a>, an object that allows you to use the font system to
+Creates a <a href="#melonfontgeneratorobject">melon.FontGeneratorObject</a>, an object that allows you to use the font system to
 consistently create fonts of the same font without constant config indexing.  
 </details>  
   
@@ -804,7 +804,7 @@ Generates a superellipse or "squircle" polygon, see https://en.wikipedia.org/wik
 
 </details>  
 
-Identical to <a href="https://github.com/melonstuff/melonlib/wiki/melon#melongeneratesuperellipse">melon.GenerateSuperellipse</a> except this generates a Mesh instead of a Polygon  
+Identical to <a href="#melongeneratesuperellipse">melon.GenerateSuperellipse</a> except this generates a Mesh instead of a Polygon  
 </details>  
   
 <details open>  
@@ -846,7 +846,7 @@ Gets a players avatar image from the cache if it exists and initiates downloadin
 | 1 | builder | [melon.GradientBuilderObj](melon.GradientBuilderObj) | The gradient builder object |   
 
 </details>  
-Creates a <a href="https://github.com/melonstuff/melonlib/wiki/melon#melongradientbuilderobj">melon.GradientBuilderObj</a> object
+Creates a <a href="#melongradientbuilderobj">melon.GradientBuilderObj</a> object
 The following example creates an image that looks like:
 !invalidlink(img)(https://i.imgur.com/Nno9xEz.png)  
   
@@ -881,7 +881,7 @@ end )
 
 </details>  
 
-Creates a <a href="https://github.com/melonstuff/melonlib/wiki/melon#melongridobject">melon.GridObject</a>  
+Creates a <a href="#melongridobject">melon.GridObject</a>  
 </details>  
   
 <details open>  
@@ -1131,7 +1131,7 @@ Formats and logs a message, also calls the hook `Melon:Log` with the logdata
 
 </details>  
 
-Get the <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonmoduleobj">melon.MODULEOBJ</a> of the given name if it exists.  
+Get the <a href="#melonmoduleobj">melon.MODULEOBJ</a> of the given name if it exists.  
 </details>  
   
 <details open>  
@@ -1192,7 +1192,7 @@ Automatically caches and returns materials, helper function for rendering hooks,
 
 </details>  
 
-Creates a new <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonstream">melon.STREAM</a> object, initialized without any data  
+Creates a new <a href="#melonstream">melon.STREAM</a> object, initialized without any data  
 </details>  
   
 <details open>  
@@ -1259,7 +1259,7 @@ If no options are given, accepts all
 | 1 | url | [melon.URL](melon.URL) | The parsed URL object |   
 
 </details>  
-Parses a string URL into a <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonurl">melon.URL</a> object or nil if it failed
+Parses a string URL into a <a href="#melonurl">melon.URL</a> object or nil if it failed
 This function is slow, cache its results, also its only really designed for http/https URLs  
 </details>  
   
@@ -1358,7 +1358,7 @@ Creates a promise
 
 </details>  
 
-Creates a <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonpromiseerrorobj">melon.PromiseErrorObj</a>  
+Creates a <a href="#melonpromiseerrorobj">melon.PromiseErrorObj</a>  
 </details>  
   
 <details open>  
@@ -1469,7 +1469,7 @@ Creates a resolved promise
 
 </details>  
 
-Runs a table of <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonpromiseobj">melon.PromiseObj</a>es  
+Runs a table of <a href="#melonpromiseobj">melon.PromiseObj</a>es  
 </details>  
   
 <details open>  
@@ -1574,7 +1574,7 @@ Scales multiple numbers
 | 1 | name | [string](https://wiki.facepunch.com/gmod/string) | Font identifier |   
 
 </details>  
-Same as <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonfont">melon.Font</a> except creates it with a invalidlink(FontData) table instead of a font name.
+Same as <a href="#melonfont">melon.Font</a> except creates it with a invalidlink(FontData) table instead of a font name.
 Dont use in rendering hooks as it is exponentially slower  
 </details>  
   
@@ -1715,7 +1715,7 @@ Gets the extension of a url, relic of the ancient past, dont use.
 
 </details>  
 
-Same as <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonfont">melon.Font</a> except the size is unscale.  
+Same as <a href="#melonfont">melon.Font</a> except the size is unscale.  
 </details>  
   
 <details open>  
@@ -2442,7 +2442,7 @@ All of these values have `Set*`/`Get*` methods for them. They can also be indexe
    
 <a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/cl_advise.lua#L31">![link](./images/link.png)</a>   
 Information for advisories
-All values are optional, (see <a href="https://github.com/melonstuff/melonlib/wiki/melon#melonadvisex">melon.AdviseX</a>)  
+All values are optional, (see <a href="#melonadvisex">melon.AdviseX</a>)  
 | Name | Type | Comment |   
 | --- | --- | --- |   
 | time | [number](https://wiki.facepunch.com/gmod/number) | Time to start at, `CurTime` |   
@@ -2532,7 +2532,7 @@ Resets all fonts forcefully
 
 </details>  
 
-Called when <a href="https://github.com/melonstuff/melonlib/wiki/melon#melondebug">melon.Debug</a> is called and should run  
+Called when <a href="#melondebug">melon.Debug</a> is called and should run  
 </details>  
   
 <details>  

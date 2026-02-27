@@ -12,7 +12,7 @@ Contains functions relating to custom iterators
 <a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/preload/sh_iter.lua#L146">![link](./images/link.png)</a>   
 <code>melon.iter.Break()</code>  
 Breaks the current iter
-Only to be called inside a <a href="https://github.com/melonstuff/melonlib/wiki/melon.iter#meloniternewiter">melon.iter.NewIter</a> wrapped iterator  
+Only to be called inside a <a href="#meloniternewiter">melon.iter.NewIter</a> wrapped iterator  
 </details>  
   
 <details open>  
@@ -51,7 +51,7 @@ Gets a stack state from the given level, providing 0 gives you the Top
 
 </details>  
 Jumps to the given index in the active iterator
-Only to be called inside a <a href="https://github.com/melonstuff/melonlib/wiki/melon.iter#meloniternewiter">melon.iter.NewIter</a> wrapped iterator  
+Only to be called inside a <a href="#meloniternewiter">melon.iter.NewIter</a> wrapped iterator  
 </details>  
   
 <details open>  
@@ -149,7 +149,7 @@ Sets the number of iterations before all iterators cancel
 
 </details>  
 Skips the given number of indices into the future of the iterator
-Only to be called inside a <a href="https://github.com/melonstuff/melonlib/wiki/melon.iter#meloniternewiter">melon.iter.NewIter</a> wrapped iterator  
+Only to be called inside a <a href="#meloniternewiter">melon.iter.NewIter</a> wrapped iterator  
 </details>  
   
 <details open>  

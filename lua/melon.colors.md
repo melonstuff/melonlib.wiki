@@ -67,7 +67,7 @@ Returns a new invalidlink(Color) thats a copy of the original given
 
 </details>  
 Returns a new table thats a copy of the original given,
-same as <a href="https://github.com/melonstuff/melonlib/wiki/melon.colors#meloncolorscopy">melon.colors.Copy</a> but without the metatable  
+same as <a href="#meloncolorscopy">melon.colors.Copy</a> but without the metatable  
 </details>  
   
 <details open>  
@@ -75,7 +75,7 @@ same as <a href="https://github.com/melonstuff/melonlib/wiki/melon.colors#melonc
    
 <a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L212">![link](./images/link.png)</a>   
 > [!NOTE]  
-> This is an alias of [melon.colors.FastColor](https://github.com/melonstuff/melonlib/wiki/melon.colors#meloncolorsfastcolor)   
+> This is an alias of [melon.colors.FastColor](#meloncolorsfastcolor)   
 </details>  
   
 <details open>  
@@ -128,7 +128,7 @@ Converts a hex color of 3, 4, 6 or 8 characters into a invalidlink(Color) object
    
 <a href="https://wiki.facepunch.com/gmod/States">![client](./images/client.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/drawing/sh_colors.lua#L254">![link](./images/link.png)</a>   
 > [!NOTE]  
-> This is an alias of [melon.colors.IsColor](https://github.com/melonstuff/melonlib/wiki/melon.colors#meloncolorsiscolor)   
+> This is an alias of [melon.colors.IsColor](#meloncolorsiscolor)   
 </details>  
   
 <details open>  

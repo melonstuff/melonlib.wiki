@@ -23,7 +23,7 @@ The source is the text, or the thing with alpha
 </details>  
 Renders the given kind of mask and continues the mask render
 This can be used to layer masks
-This must be called post <a href="https://github.com/melonstuff/melonlib/wiki/melon.masks#melonmaskssource">melon.masks.Source</a>
+This must be called post <a href="#melonmaskssource">melon.masks.Source</a>
 You still need to call End  
 </details>  
   

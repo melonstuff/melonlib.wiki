@@ -78,7 +78,7 @@ Removes an await notification callback
 
 </details>  
 Notifies a player of the completion of a serverside task
-Paired with <a href="https://github.com/melonstuff/melonlib/wiki/melon.net#melonnetawaitnotify">melon.net.AwaitNotify</a>  
+Paired with <a href="#melonnetawaitnotify">melon.net.AwaitNotify</a>  
   
 ```lua  
 net.Receive("create_file", function(_, ply)
@@ -99,7 +99,7 @@ end )
    
 <a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net.lua#L81">![link](./images/link.png)</a>   
 > [!NOTE]  
-> This is an alias of [melon.net.Watch](https://github.com/melonstuff/melonlib/wiki/melon.net#melonnetwatch)   
+> This is an alias of [melon.net.Watch](#melonnetwatch)   
 </details>  
   
 <details open>  
@@ -191,7 +191,7 @@ Due to this features immediate use case, every value is optional by default
 
 </details>  
 
-Unwatches a network message added with <a href="https://github.com/melonstuff/melonlib/wiki/melon.net#melonnetwatch">melon.net.Watch</a>  
+Unwatches a network message added with <a href="#melonnetwatch">melon.net.Watch</a>  
   
 ```lua  
 melon.net.Unwatch("ping_net_name", "Other Identifier")  
@@ -476,7 +476,7 @@ Adds a schema row to the schema, used to send nested schemas
    
 <a href="https://wiki.facepunch.com/gmod/States">![shared](./images/shared.png)</a> <a href="https://github.com/melonstuff/melonlib/tree/main/lua/melon/core/data/sh_net_notify.lua#L21">![link](./images/link.png)</a>   
 
-Describes the type of notification for <a href="https://github.com/melonstuff/melonlib/wiki/melon.net#melonnetnotify">melon.net.Notify</a>  
+Describes the type of notification for <a href="#melonnetnotify">melon.net.Notify</a>  
 | Name | Description |   
 | --- | --- |   
 | NOTIFY_OTHER | Custom notification |   
